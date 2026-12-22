@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bystrzak — ekran</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/wspolne.css">
+<link rel="stylesheet" href="/pokoj.css">
+<link rel="stylesheet" href="/tv.css">
+</head>
+<body>
+<div id="tlo" aria-hidden="true">
+  <span class="plama p1"></span><span class="plama p2"></span><span class="plama p3"></span><span class="plama p4"></span>
+  <span class="siatka"></span>
+  <span class="reflektor r1"></span><span class="reflektor r2"></span><span class="reflektor r3"></span>
+  <canvas id="czasteczki"></canvas>
+  <span class="winieta"></span>
+</div>
+
+<main id="scena" aria-live="polite">
+  <div id="maskotka" class="maskotka macha" aria-hidden="true"></div>
+</main>
+<div id="przejscie" aria-hidden="true"></div>
+
+<section id="start" class="start">
+  <div class="start-gora">
+    <div class="start-maskotka maskotka macha" aria-hidden="true"></div>
+    <img class="start-logo" src="/grafika/logo.svg" alt="Bystrzak">
+  </div>
+  <p class="start-podtytul">quiz na kanapę · grasz telefonem</p>
+  <button id="wlacz" class="btn btn-duzy" type="button">Włącz ekran</button>
+  <p id="start-mini" class="start-mini">kliknięcie włącza dźwięk i lektora</p>
+</section>
+
+<canvas id="konfetti" aria-hidden="true"></canvas>
+<section id="pauza" class="pauza-zaslona ukryty" aria-live="assertive">
+  <div class="pz-tresc">
+    <div class="pz-ikona" aria-hidden="true">⏸</div>
+    <h2 class="pz-tytul">Pauza</h2>
+    <p id="pauza-kto" class="pz-kto"></p>
+    <div id="pauza-licznik" class="pz-licznik ukryty"></div>
+    <button id="pauza-wznow" class="btn btn-duzy pz-wznow dla-hosta" type="button">▶ Gramy dalej</button>
+    <p class="pz-pomoc dla-hosta"><kbd>P</kbd> albo <kbd>Esc</kbd> — wznów</p>
+  </div>
+</section>
+<div id="polaczenie" class="polaczenie ukryty">Łączę z serwerem…</div>
+<div id="wycisz" class="wycisz ukryty" aria-label="wyciszono">🔇 wyciszono</div>
+<div class="podpowiedz">
+  <span id="podglad" class="podglad ukryty">👁 Podgląd bez sterowania</span>
+  <span id="kod-mini" class="kod-mini ukryty"></span>
+  <button id="pauza-btn" class="pauza-btn ukryty" type="button" aria-label="Pauza (P)" title="Pauza (P)">⏸ Pauza</button>
+  <span id="klawisze"><kbd>Spacja</kbd> dalej · <kbd>P</kbd> pauza · <kbd>M</kbd> wycisz · <kbd>F</kbd> pełny ekran</span>
+</div>
+
+<script src="/shared/konfig.js"></script>
+<script src="/pokoj.js"></script>
+<script src="/lektor.js"></script>
+<script src="/tv.js"></script>
+</body>
+</html>

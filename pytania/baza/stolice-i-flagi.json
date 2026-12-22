@@ -1,0 +1,381 @@
+{
+  "tytul": "Stolice i flagi",
+  "pytania": [
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jaka jest stolica Japonii?",
+      "odpowiedzi": [
+        "Osaka",
+        "Nagoya",
+        "Tokio",
+        "Sapporo"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Tokio dawniej nazywało się Edo, a nazwę zmieniono w 1868 roku."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jaka jest stolica Kanady?",
+      "odpowiedzi": [
+        "Toronto",
+        "Ottawa",
+        "Montreal",
+        "Vancouver"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Ottawę na stolicę wybrała królowa Wiktoria w 1857 roku."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jaka jest stolica Brazylii?",
+      "odpowiedzi": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador",
+        "Brasília"
+      ],
+      "poprawna": 3,
+      "ciekawostka": "Brasílię zbudowano w latach 1956–1960 jako nową stolicę w głębi kraju."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jaka jest stolica Turcji?",
+      "odpowiedzi": [
+        "Stambuł",
+        "Izmir",
+        "Ankara",
+        "Antalya"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Stambuł był stolicą Imperium Osmańskiego, a Ankarę wybrano na stolicę nowego państwa w 1923 roku."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jaka jest stolica Kenii?",
+      "odpowiedzi": [
+        "Mombasa",
+        "Kampala",
+        "Addis Abeba",
+        "Nairobi"
+      ],
+      "poprawna": 3,
+      "ciekawostka": "Nairobi leży na wysokości około 1800 metrów nad poziomem morza."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jaka jest stolica Peru?",
+      "odpowiedzi": [
+        "Quito",
+        "Bogota",
+        "Lima",
+        "Santiago"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Lima leży na pustynnym wybrzeżu Pacyfiku."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jaka jest stolica Norwegii?",
+      "odpowiedzi": [
+        "Sztokholm",
+        "Oslo",
+        "Bergen",
+        "Helsinki"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Oslo przez ponad 300 lat nosiło nazwę Christiania."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jaka jest stolica Tajlandii?",
+      "odpowiedzi": [
+        "Hanoi",
+        "Phnom Penh",
+        "Manila",
+        "Bangkok"
+      ],
+      "poprawna": 3,
+      "ciekawostka": "Tajowie nazywają swoją stolicę Krung Thep."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Jaka jest stolica Mongolii?",
+      "odpowiedzi": [
+        "Karakorum",
+        "Ułan Ude",
+        "Irkuck",
+        "Ułan Bator"
+      ],
+      "poprawna": 3,
+      "ciekawostka": "Karakorum było stolicą imperium mongolskiego w XIII wieku."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jaka jest stolica Argentyny?",
+      "odpowiedzi": [
+        "Montevideo",
+        "Santiago",
+        "Buenos Aires",
+        "Asunción"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Nazwa Buenos Aires oznacza „dobre powietrze”."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jaka jest stolica Islandii?",
+      "odpowiedzi": [
+        "Nuuk",
+        "Tórshavn",
+        "Oslo",
+        "Reykjavik"
+      ],
+      "poprawna": 3,
+      "ciekawostka": "Nazwa Reykjavik oznacza „zatokę dymów”."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Jaka jest stolica Nigerii?",
+      "odpowiedzi": [
+        "Lagos",
+        "Kano",
+        "Ibadan",
+        "Abuja"
+      ],
+      "poprawna": 3,
+      "ciekawostka": "Abudża zastąpiła Lagos jako stolicę w 1991 roku."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jaka jest stolica Korei Południowej?",
+      "odpowiedzi": [
+        "Busan",
+        "Pjongjang",
+        "Seul",
+        "Incheon"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Seul leży nad rzeką Han."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jaka jest stolica Hiszpanii?",
+      "odpowiedzi": [
+        "Barcelona",
+        "Walencja",
+        "Sewilla",
+        "Madryt"
+      ],
+      "poprawna": 3,
+      "ciekawostka": "Madryt leży na wysokości około 650 metrów nad poziomem morza."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Jaka jest stolica Etiopii?",
+      "odpowiedzi": [
+        "Kartum",
+        "Dar es Salaam",
+        "Kampala",
+        "Addis Abeba"
+      ],
+      "poprawna": 3,
+      "ciekawostka": "Nazwa Addis Abeba oznacza „Nowy Kwiat” w języku amharskim."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jaka jest stolica Gruzji?",
+      "odpowiedzi": [
+        "Erywań",
+        "Baku",
+        "Kiszyniów",
+        "Tbilisi"
+      ],
+      "poprawna": 3,
+      "ciekawostka": "Nazwa stolicy pochodzi od słowa oznaczającego ciepło, bo miasto leży nad gorącymi źródłami."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jaka jest stolica Włoch?",
+      "odpowiedzi": [
+        "Mediolan",
+        "Neapol",
+        "Rzym",
+        "Turyn"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Koloseum w Rzymie mogło pomieścić około 50 tysięcy widzów."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Co przedstawia czerwony liść na fladze Kanady?",
+      "odpowiedzi": [
+        "Dąb",
+        "Klon",
+        "Jesion",
+        "Buk"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Flaga z liściem klonu obowiązuje od 1965 roku."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jaki motyw jest na fladze Szwecji?",
+      "odpowiedzi": [
+        "Krzyż maltański",
+        "Półksiężyc",
+        "Gwiazda",
+        "Krzyż skandynawski"
+      ],
+      "poprawna": 3,
+      "ciekawostka": "Krzyż skandynawski występuje też na flagach Danii, Norwegii, Finlandii i Islandii."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Która flaga państwowa jest jedyną nieprostokątną na świecie?",
+      "odpowiedzi": [
+        "Szwajcarii",
+        "Watykanu",
+        "Nepalu",
+        "Japonii"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Składa się z dwóch trójkątów ułożonych jeden na drugim."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jaka jest stolica Węgier?",
+      "odpowiedzi": [
+        "Wiedeń",
+        "Bratysława",
+        "Praga",
+        "Budapeszt"
+      ],
+      "poprawna": 3,
+      "ciekawostka": "Budapeszt powstał w 1873 roku z połączenia Budy, Óbudy i Peszt."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jaka jest stolica Austrii?",
+      "odpowiedzi": [
+        "Salzburg",
+        "Graz",
+        "Innsbruck",
+        "Wiedeń"
+      ],
+      "poprawna": 3,
+      "ciekawostka": "Państwowa Opera w Wiedniu została otwarta w 1869 roku."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Państwo Watykan leży w granicach miasta Rzym.",
+      "poprawna": true,
+      "ciekawostka": "Watykan ma mniej niż pół kilometra kwadratowego powierzchni i jest najmniejszym państwem świata."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Trzęsienie ziemi z 1755 roku zniszczyło większość Lizbony.",
+      "poprawna": true,
+      "ciekawostka": "Wstrząs wywołał tsunami i pożary, które dodatkowo zniszczyły miasto."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Na węgierskiej fladze pasy są ułożone poziomo, a na włoskiej pionowo.",
+      "poprawna": true,
+      "ciekawostka": "Węgierska flaga ma barwy: od góry czerwoną, białą i zieloną."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "prawda_falsz",
+      "trudnosc": 1,
+      "pytanie": "Na fladze Japonii jest czerwone koło na białym tle.",
+      "poprawna": true,
+      "ciekawostka": "Czerwone koło symbolizuje słońce, a Japonię nazywa się Krajem Wschodzącego Słońca."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "Ile gwiazd ma flaga Stanów Zjednoczonych?",
+      "poprawna": 50,
+      "jednostka": "gwiazd",
+      "ciekawostka": "Ostatnim stanem, który dołączył do Unii, były Hawaje w 1959 roku."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "liczba",
+      "trudnosc": 1,
+      "pytanie": "Ile kolorów ma flaga Holandii?",
+      "poprawna": 3,
+      "jednostka": "kolory",
+      "ciekawostka": "Pasy flagi Holandii są poziome, a flaga Francji ma pasy pionowe."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "liczba",
+      "trudnosc": 3,
+      "pytanie": "Ile kantonów tworzy Szwajcarię?",
+      "poprawna": 26,
+      "jednostka": "kantonów",
+      "ciekawostka": "Każdy kanton ma własną konstytucję i parlament."
+    },
+    {
+      "kategoria": "Stolice i flagi",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "Ile gwiazd ma flaga Chin?",
+      "poprawna": 5,
+      "jednostka": "gwiazd",
+      "ciekawostka": "Duża gwiazda symbolizuje Komunistyczną Partię Chin, a cztery mniejsze – klasy społeczne."
+    }
+  ]
+}

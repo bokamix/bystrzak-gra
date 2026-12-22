@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#0a0720">
+<meta name="format-detection" content="telephone=no">
+<title>Bystrzak — quiz na kanapę</title>
+<meta name="description" content="Imprezowy quiz: pytania na telewizorze, odpowiedzi na telefonach.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/wspolne.css">
+<link rel="stylesheet" href="/pokoj.css">
+<link rel="stylesheet" href="/start.css">
+</head>
+<body>
+<div class="tlo" aria-hidden="true"><i></i><i></i><i></i></div>
+<main>
+  <header>
+    <div id="sowa"></div>
+    <h1><img src="/grafika/logo.svg" alt="Bystrzak"></h1>
+    <p>quiz na kanapę · grasz telefonem</p>
+  </header>
+  <div class="wybor">
+    <section class="karta glowna">
+      <h2>Wpisz kod pokoju</h2>
+      <p>Jest na telewizorze, obok kodu QR.</p>
+      <div id="kod"></div>
+    </section>
+    <section class="karta druga">
+      <div class="ekranik" aria-hidden="true"><span><b>K7QF</b></span></div>
+      <div class="opis">
+        <h2>Zaczynasz zabawę?</h2>
+        <p>Ten ekran pokaże pytania, a gracze dołączą telefonami. Najlepiej telewizor albo laptop.</p>
+      </div>
+      <a class="stworz" href="/tv">Stwórz grę na tym ekranie</a>
+    </section>
+  </div>
+</main>
+<noscript>Bystrzak potrzebuje włączonego JavaScriptu.</noscript>
+<script src="/shared/konfig.js"></script>
+<script src="/pokoj.js"></script>
+<script src="/start.js"></script>
+</body>
+</html>

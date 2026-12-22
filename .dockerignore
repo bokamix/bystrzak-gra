@@ -1,0 +1,18 @@
+# Do obrazu idzie tylko to, co wymienia Dockerfile; tu odcinamy resztę, żeby nie wysyłać jej do budowania.
+**
+!package.json
+!package-lock.json
+!server.js
+!serwer
+!shared
+!scripts/lektor.js
+!scripts/lektor-tts.py
+!scripts/lektor-wilga.py
+!scripts/logi.js
+!lektor
+!pytania
+!public
+**/.DS_Store
+**/.env*
+**/*.log
+**/__pycache__

@@ -1,0 +1,350 @@
+{
+  "tytul": "Technologia i internet",
+  "pytania": [
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Co oznacza skrót HTML?",
+      "odpowiedzi": [
+        "HyperText Markup Language",
+        "High Tech Mail Link",
+        "Home Tool Model Language",
+        "Hyperlink Text Maker Line"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Język HTML stworzył Tim Berners-Lee, pracując w CERN."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "liczba",
+      "trudnosc": 1,
+      "pytanie": "Ile bitów ma jeden bajt?",
+      "poprawna": 8,
+      "jednostka": "bitów",
+      "ciekawostka": "Bajt może przyjąć jedną z 256 wartości."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Która firma stworzyła system Windows?",
+      "odpowiedzi": [
+        "Apple",
+        "IBM",
+        "Microsoft",
+        "Xerox"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Microsoft założyli w 1975 roku Bill Gates i Paul Allen."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Co to jest phishing?",
+      "odpowiedzi": [
+        "Szyfrowanie dysku",
+        "Wyłudzanie danych przez fałszywe wiadomości",
+        "Automatyczna aktualizacja",
+        "Przesyłanie plików P2P"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Nazwa pochodzi od angielskiego „fishing”, czyli łowienie ryb."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Protokół HTTPS szyfruje dane między przeglądarką a serwerem.",
+      "poprawna": true,
+      "ciekawostka": "Kłódka w pasku adresu oznacza szyfrowane połączenie, a nie to, że strona jest uczciwa."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "Ile bitów ma adres IPv4?",
+      "poprawna": 32,
+      "jednostka": "bity",
+      "ciekawostka": "Adres IPv6 ma 128 bitów."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto stworzył język Python?",
+      "odpowiedzi": [
+        "James Gosling",
+        "Guido van Rossum",
+        "Larry Wall",
+        "Yukihiro Matsumoto"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Nazwa Pythona nawiązuje do brytyjskiego programu komediowego „Monty Python”."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Który system tłumaczy nazwy stron na adresy IP?",
+      "odpowiedzi": [
+        "FTP",
+        "DNS",
+        "SMTP",
+        "SSH"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "DNS to skrót od angielskiego „Domain Name System”."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "Ile znaków ma podstawowy zestaw ASCII?",
+      "poprawna": 128,
+      "jednostka": "znaków",
+      "ciekawostka": "Zestaw ASCII koduje każdy znak na 7 bitach."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Który protokół służy do wysyłania poczty elektronicznej między serwerami?",
+      "odpowiedzi": [
+        "HTTP",
+        "FTP",
+        "SMTP",
+        "DHCP"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "SMTP domyślnie działa na porcie 25."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Kod QR może przechować tylko cyfry.",
+      "poprawna": false,
+      "ciekawostka": "Kod QR może zawierać tekst, adresy URL i dane binarne."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Co oznacza skrót USB?",
+      "odpowiedzi": [
+        "Universal Serial Bus",
+        "Ultra Speed Board",
+        "Unified System Bridge",
+        "Universal Storage Block"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Pierwsze standardy USB pojawiły się w połowie lat 90. XX wieku."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "Ile odcieni może przyjąć jeden kanał koloru w zapisie 8-bitowym?",
+      "poprawna": 256,
+      "jednostka": "odcieni",
+      "ciekawostka": "Zapis RGB w 24 bitach daje ponad 16 milionów kolorów."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jaka technologia służy do bezprzewodowej łączności na krótkim dystansie?",
+      "odpowiedzi": [
+        "Ethernet",
+        "Token Ring",
+        "Bluetooth",
+        "Światłowód"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Nazwa Bluetooth pochodzi od duńskiego króla Haralda „Sinozębego”."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Pierwszy serwer WWW powstał w CERN.",
+      "poprawna": true,
+      "ciekawostka": "CERN znajduje się w Szwajcarii, w pobliżu Genewy."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jak nazywa się język zapytań do relacyjnych baz danych?",
+      "odpowiedzi": [
+        "HTML",
+        "CSS",
+        "SQL",
+        "XML"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "SQL pierwotnie nazywał się SEQUEL."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "Na którym porcie domyślnie działa protokół HTTP?",
+      "poprawna": 80,
+      "ciekawostka": "HTTPS domyślnie korzysta z portu 443."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Czym jest router?",
+      "odpowiedzi": [
+        "Program antywirusowy",
+        "Urządzenie kierujące pakiety między sieciami",
+        "Pamięć podręczna",
+        "Typ ekranu"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Router w domu zwykle łączy sieć lokalną z internetem."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "prawda_falsz",
+      "trudnosc": 1,
+      "pytanie": "Skrót Ctrl+C w większości systemów kopiuje zaznaczony tekst.",
+      "poprawna": true,
+      "ciekawostka": "Skrót Ctrl+V wkleja skopiowany fragment."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Kto stworzył jądro Linux?",
+      "odpowiedzi": [
+        "Richard Stallman",
+        "Linus Torvalds",
+        "Dennis Ritchie",
+        "Ken Thompson"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Torvalds ogłosił projekt w 1991 roku jako swoje hobby."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Co oznacza skrót CPU?",
+      "odpowiedzi": [
+        "Central Processing Unit",
+        "Computer Power Unit",
+        "Central Program Utility",
+        "Control Processing Unit"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Procesor wykonuje instrukcje programów."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jak nazywa się model korzystania z danych i programów na zdalnych serwerach przez internet?",
+      "odpowiedzi": [
+        "Sieć lokalna",
+        "Chmura obliczeniowa",
+        "Dysk twardy",
+        "Pendrive"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Nazwa pochodzi od rysunku chmury, którym na schematach oznacza się internet."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jaki skrót zamyka aktywne okno w systemie Windows?",
+      "odpowiedzi": [
+        "Ctrl+Z",
+        "Alt+F4",
+        "Shift+Tab",
+        "Win+D"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Skrót Win+D pokazuje pulpit."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "W którym roku zaprezentowano pierwszy iPhone'a?",
+      "odpowiedzi": [
+        "2005",
+        "2007",
+        "2009",
+        "2011"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Zaprezentował go Steve Jobs w styczniu 2007 roku."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "liczba",
+      "trudnosc": 3,
+      "pytanie": "W którym roku opublikowano pierwszą stronę WWW?",
+      "poprawna": 1991,
+      "jednostka": "rok",
+      "ciekawostka": "Pierwsza strona działała na serwerze w CERN."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Który format obrazu stosuje kompresję stratną?",
+      "odpowiedzi": [
+        "PNG",
+        "JPEG",
+        "BMP",
+        "SVG"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "PNG zachowuje każdy piksel, bo stosuje kompresję bezstratną."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "prawda_falsz",
+      "trudnosc": 3,
+      "pytanie": "Pierwszy komercyjny mikroprocesor, Intel 4004, pojawił się w 1971 roku.",
+      "poprawna": true,
+      "ciekawostka": "Intel 4004 był procesorem 4-bitowym."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Co to jest RAM?",
+      "odpowiedzi": [
+        "Procesor",
+        "Pamięć operacyjna o dostępie swobodnym",
+        "Karta graficzna",
+        "Dysk SSD"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Pamięć RAM traci zawartość po wyłączeniu zasilania."
+    },
+    {
+      "kategoria": "Technologia i internet",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Co oznacza skrót PDF?",
+      "odpowiedzi": [
+        "Portable Document Format",
+        "Personal Data File",
+        "Print Digital Format",
+        "Page Design Format"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Format PDF stworzyła firma Adobe."
+    }
+  ]
+}

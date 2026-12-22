@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 232" class="bz-maskotka" role="img" aria-label="Bystrzak — sowa w okularach">
+  <!-- Maskotka Bystrzaka: sowa w limonkowych okularach z iskrą na czubku. Oryginalny projekt (zadanie 002).
+       Części animowane klasami CSS (tv.css): .bz-postac, .bz-powieki, .bz-zrenice, .bz-oczy-radosc, .bz-mysli,
+       .bz-skrzydlo-l/.bz-skrzydlo-p, .bz-brew-l/.bz-brew-p, .bz-iskra. Nastroje: rodzic z klasą mysli | radosc | macha. -->
+  <defs>
+    <radialGradient id="bzCialo" cx="38%" cy="28%" r="80%">
+      <stop offset="0" stop-color="#a57dff"/><stop offset=".5" stop-color="#6c3df2"/><stop offset="1" stop-color="#36179a"/>
+    </radialGradient>
+    <radialGradient id="bzBrzuch" cx="50%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#fff8e4"/><stop offset="1" stop-color="#ffcb6e"/>
+    </radialGradient>
+    <linearGradient id="bzSkrzydlo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b30e6"/><stop offset="1" stop-color="#2a127a"/>
+    </linearGradient>
+    <radialGradient id="bzOko" cx="42%" cy="38%" r="65%">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe5ff"/>
+    </radialGradient>
+    <linearGradient id="bzIskraG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4ffb0"/><stop offset=".5" stop-color="#c6ff3d"/><stop offset="1" stop-color="#33e1ff"/>
+    </linearGradient>
+  </defs>
+  <ellipse class="bz-cien" cx="100" cy="224" rx="54" ry="7" fill="#000" opacity=".28"/>
+  <g class="bz-postac">
+    <g class="bz-skrzydlo-l"><path d="M44 118 C16 128 10 170 28 194 C42 182 54 162 60 138 Z" fill="url(#bzSkrzydlo)" stroke="#1c0b55" stroke-width="4" stroke-linejoin="round"/></g>
+    <g class="bz-skrzydlo-p"><path d="M156 118 C184 128 190 170 172 194 C158 182 146 162 140 138 Z" fill="url(#bzSkrzydlo)" stroke="#1c0b55" stroke-width="4" stroke-linejoin="round"/></g>
+    <path d="M56 64 L40 22 L84 50 Z" fill="#4a22c6" stroke="#1c0b55" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M144 64 L160 22 L116 50 Z" fill="#4a22c6" stroke="#1c0b55" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M100 40 C152 40 172 82 172 130 C172 184 142 214 100 214 C58 214 28 184 28 130 C28 82 48 40 100 40 Z" fill="url(#bzCialo)" stroke="#1c0b55" stroke-width="4"/>
+    <path d="M60 54 C74 46 88 44 100 44" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="5" stroke-linecap="round"/>
+    <path d="M100 120 C131 120 148 148 148 174 C148 198 127 210 100 210 C73 210 52 198 52 174 C52 148 69 120 100 120 Z" fill="url(#bzBrzuch)"/>
+    <g fill="none" stroke="#e5a243" stroke-width="3" stroke-linecap="round" opacity=".85">
+      <path d="M82 152 q6 6 12 0"/><path d="M106 152 q6 6 12 0"/>
+      <path d="M70 172 q6 6 12 0"/><path d="M94 172 q6 6 12 0"/><path d="M118 172 q6 6 12 0"/>
+      <path d="M82 192 q6 6 12 0"/><path d="M106 192 q6 6 12 0"/>
+    </g>
+    <path d="M100 68 C78 56 38 64 38 98 C38 126 64 136 100 126 C136 136 162 126 162 98 C162 64 122 56 100 68 Z" fill="#9b75ff" opacity=".5"/>
+    <g class="bz-brwi" fill="none" stroke="#1c0b55" stroke-width="5" stroke-linecap="round">
+      <path class="bz-brew-l" d="M50 62 L88 68"/><path class="bz-brew-p" d="M112 68 L150 62"/>
+    </g>
+    <g class="bz-oczy">
+      <circle cx="72" cy="98" r="27" fill="url(#bzOko)"/>
+      <circle cx="128" cy="98" r="27" fill="url(#bzOko)"/>
+      <g class="bz-zrenice">
+        <circle cx="75" cy="100" r="12.5" fill="#1a0b45"/><circle cx="131" cy="100" r="12.5" fill="#1a0b45"/>
+        <circle cx="79.5" cy="95" r="4.6" fill="#fff"/><circle cx="135.5" cy="95" r="4.6" fill="#fff"/>
+        <circle cx="71" cy="105" r="2" fill="#fff" opacity=".7"/><circle cx="127" cy="105" r="2" fill="#fff" opacity=".7"/>
+      </g>
+      <g class="bz-powieki" fill="#7448f4">
+        <ellipse cx="72" cy="98" rx="28" ry="28"/><ellipse cx="128" cy="98" rx="28" ry="28"/>
+      </g>
+      <g class="bz-oczy-radosc" fill="none" stroke="#1a0b45" stroke-width="7" stroke-linecap="round">
+        <path d="M58 104 Q72 84 86 104"/><path d="M114 104 Q128 84 142 104"/>
+      </g>
+      <g fill="none" stroke="#c6ff3d" stroke-width="6.5">
+        <circle cx="72" cy="98" r="28"/><circle cx="128" cy="98" r="28"/>
+        <path d="M94 88 Q100 82 106 88" stroke-linecap="round"/>
+      </g>
+      <path d="M52 84 A22 22 0 0 1 66 74" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+      <path d="M108 84 A22 22 0 0 1 122 74" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+    </g>
+    <path class="bz-dziob" d="M89 122 L111 122 L100 141 Z" fill="#ff9a1f" stroke="#1c0b55" stroke-width="3.5" stroke-linejoin="round"/>
+    <ellipse cx="46" cy="128" rx="9" ry="5" fill="#ff7bd5" opacity=".55"/>
+    <ellipse cx="154" cy="128" rx="9" ry="5" fill="#ff7bd5" opacity=".55"/>
+    <g fill="#ff9a1f" stroke="#1c0b55" stroke-width="3.5">
+      <ellipse cx="80" cy="214" rx="13" ry="7"/><ellipse cx="120" cy="214" rx="13" ry="7"/>
+    </g>
+    <path class="bz-iskra" d="M100 6 L107 26 L127 33 L107 40 L100 60 L93 40 L73 33 L93 26 Z" fill="url(#bzIskraG)" stroke="#1c0b55" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <g class="bz-mysli" fill="#ffffff" stroke="#1c0b55" stroke-width="2.5">
+    <circle cx="168" cy="44" r="5"/><circle cx="180" cy="27" r="7"/><circle cx="191" cy="9" r="6"/>
+  </g>
+</svg>

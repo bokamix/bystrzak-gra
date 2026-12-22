@@ -1,0 +1,365 @@
+{
+  "tytul": "Ciało człowieka",
+  "pytania": [
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Która kość jest najmniejsza w ciele człowieka?",
+      "odpowiedzi": [
+        "Strzemiączko",
+        "Kość piszczelowa",
+        "Kość jarzmowa",
+        "Kość promieniowa"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Strzemiączko, kość ucha środkowego, ma długość kilku milimetrów."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "W przybliżeniu, ile litrów krwi ma przeciętny dorosły człowiek?",
+      "poprawna": 5,
+      "jednostka": "litrów",
+      "ciekawostka": "Krew krąży w całym ciele mniej więcej raz na minutę."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Która część siatkówki odpowiada za ostre widzenie?",
+      "odpowiedzi": [
+        "Plamka żółta",
+        "Plamka ślepa",
+        "Tęczówka",
+        "Rogówka"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Plamka żółta to najczulsze miejsce siatkówki."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Który narząd wytwarza insulinę?",
+      "odpowiedzi": [
+        "Wątroba",
+        "Trzustka",
+        "Nerka",
+        "Śledziona"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Insulina obniża poziom cukru we krwi."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Który mięsień oddziela klatkę piersiową od jamy brzusznej i bierze udział w oddychaniu?",
+      "odpowiedzi": [
+        "Czworogłowy",
+        "Przepona",
+        "Dwugłowy",
+        "Brzuchaty"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Czkawka to nagłe skurcze przepony."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Serce dorosłego człowieka bije szybciej niż serce kolibra.",
+      "poprawna": false,
+      "ciekawostka": "Serce kolibra bije ponad sto razy na minutę."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Która witamina powstaje w skórze pod wpływem słońca?",
+      "odpowiedzi": [
+        "Witamina C",
+        "Witamina D",
+        "Witamina K",
+        "Witamina B12"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Witamina D pomaga organizmowi wchłaniać wapń."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "Ile zębów ma dorosły człowiek, nie licząc zębów mądrości?",
+      "poprawna": 28,
+      "jednostka": "zębów",
+      "ciekawostka": "Zęby mądrości zwykle wyrastają między 17. a 25. rokiem życia."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Który narząd produkuje żółć?",
+      "odpowiedzi": [
+        "Żołądek",
+        "Wątroba",
+        "Trzustka",
+        "Nerka"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Żółć jest magazynowana w pęcherzyku żółciowym."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "W przybliżeniu, ile procent energii zużywanej przez organizm pochłania mózg?",
+      "poprawna": 20,
+      "jednostka": "%",
+      "ciekawostka": "Dużą część energii mózgu zużywa na przesyłanie sygnałów między neuronami."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "Ile par żeber ma zwykle człowiek?",
+      "poprawna": 12,
+      "jednostka": "par",
+      "ciekawostka": "Niektórzy ludzie mają dodatkowe żebro szyjne."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Które białko buduje włosy i paznokcie?",
+      "odpowiedzi": [
+        "Kolagen",
+        "Keratyna",
+        "Hemoglobina",
+        "Elastyna"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Paznokcie rosną zwykle kilka milimetrów miesięcznie."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Za co odpowiadają kanały półkoliste w uchu?",
+      "odpowiedzi": [
+        "Słuch",
+        "Węch",
+        "Równowagę",
+        "Smak"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Kanały półkoliste wykrywają obroty głowy."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Która grupa krwi jest uważana za uniwersalnego dawcę?",
+      "odpowiedzi": [
+        "0 Rh-",
+        "A Rh+",
+        "AB Rh+",
+        "B Rh-"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Osoba z grupą AB Rh+ może przyjmować krew każdej grupy."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Który nerw przekazuje do mózgu obraz z siatkówki?",
+      "odpowiedzi": [
+        "Nerw słuchowy",
+        "Nerw wzrokowy",
+        "Nerw twarzowy",
+        "Nerw kulszowy"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Nerw wzrokowy składa się z włókien wychodzących z siatkówki oka."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Lewe płuco człowieka jest mniejsze od prawego.",
+      "poprawna": true,
+      "ciekawostka": "Lewe płuco jest mniejsze, bo robi miejsce dla serca."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Która część oka reguluje ilość światła wpadającego do oka i nadaje mu kolor?",
+      "odpowiedzi": [
+        "Rogówka",
+        "Tęczówka",
+        "Soczewka",
+        "Siatkówka"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Barwnik tęczówki decyduje o kolorze oczu."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jak nazywa się płynna część krwi, w której unoszą się komórki?",
+      "odpowiedzi": [
+        "Żółć",
+        "Osocze",
+        "Ślina",
+        "Limfa"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Osocze stanowi około 55% objętości krwi."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "liczba",
+      "trudnosc": 1,
+      "pytanie": "W przybliżeniu, ile procent masy ciała dorosłego mężczyzny stanowi woda?",
+      "poprawna": 60,
+      "jednostka": "%",
+      "ciekawostka": "Mózg w około 75% składa się z wody."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jaki hormon wydziela się w stresie i przyspiesza bicie serca?",
+      "odpowiedzi": [
+        "Insulina",
+        "Adrenalina",
+        "Melatonina",
+        "Estrogen"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Ten hormon wydzielają nadnercza, które leżą nad nerkami."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jak nazywa się najdłuższa kość ciała człowieka?",
+      "odpowiedzi": [
+        "Kość udowa",
+        "Piszczel",
+        "Kość ramienna",
+        "Strzałka"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Kość udowa łączy miednicę z kolanem."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "prawda_falsz",
+      "trudnosc": 1,
+      "pytanie": "Żołądek zawiera kwas solny, który pomaga trawić pokarm.",
+      "poprawna": true,
+      "ciekawostka": "Kwas solny w żołądku ma pH około 1 do 2."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Które białko przenosi tlen we krwi?",
+      "odpowiedzi": [
+        "Keratyna",
+        "Hemoglobina",
+        "Insulina",
+        "Kolagen"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Żelazo zawarte w hemoglobinie nadaje krwi czerwony kolor."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "liczba",
+      "trudnosc": 1,
+      "pytanie": "Ile palców mają łącznie dłonie człowieka?",
+      "poprawna": 10,
+      "jednostka": "palców",
+      "ciekawostka": "Odcisk palca każdego człowieka jest praktycznie niepowtarzalny."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "prawda_falsz",
+      "trudnosc": 3,
+      "pytanie": "Sam mózg nie ma receptorów bólu.",
+      "poprawna": true,
+      "ciekawostka": "Ból głowy odczuwają opony mózgowe i naczynia, a nie sama tkanka mózgu."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jak nazywa się spiralny narząd w uchu wewnętrznym, odpowiedzialny za słuch?",
+      "odpowiedzi": [
+        "Bębenek",
+        "Ślimak",
+        "Młoteczek",
+        "Strzemiączko"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "W ślimaku znajdują się komórki rzęsate, które zamieniają drgania na impulsy nerwowe."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Które komórki krwi odpowiadają za krzepnięcie?",
+      "odpowiedzi": [
+        "Erytrocyty",
+        "Płytki krwi",
+        "Limfocyty",
+        "Neutrofile"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Płytki krwi powstają z dużych komórek szpiku kostnego."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "prawda_falsz",
+      "trudnosc": 1,
+      "pytanie": "Kości człowieka są martwe i się nie zmieniają.",
+      "poprawna": false,
+      "ciekawostka": "Kości przebudowują się przez całe życie."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Która witamina jest potrzebna do prawidłowego krzepnięcia krwi?",
+      "odpowiedzi": [
+        "Witamina A",
+        "Witamina K",
+        "Witamina E",
+        "Witamina B1"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Nazwa witaminy K pochodzi od niemieckiego słowa „Koagulation”, czyli krzepnięcie."
+    },
+    {
+      "kategoria": "Ciało człowieka",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Która część mózgu odpowiada głównie za równowagę i koordynację ruchów?",
+      "odpowiedzi": [
+        "Móżdżek",
+        "Półkule mózgowe",
+        "Podwzgórze",
+        "Rdzeń kręgowy"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Móżdżek leży z tyłu czaszki, pod półkulami mózgu."
+    }
+  ]
+}

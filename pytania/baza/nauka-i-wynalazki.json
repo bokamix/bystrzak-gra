@@ -1,0 +1,370 @@
+{
+  "tytul": "Nauka i wynalazki",
+  "pytania": [
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto sformułował prawa ruchu i prawo powszechnego ciążenia?",
+      "odpowiedzi": [
+        "Isaac Newton",
+        "Johannes Kepler",
+        "Galileusz",
+        "Kopernik"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Newton opublikował te prawa w dziele „Principia” w 1687 roku."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto odkrył penicylinę w 1928 roku?",
+      "odpowiedzi": [
+        "Alexander Fleming",
+        "Louis Pasteur",
+        "Robert Koch",
+        "Joseph Lister"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Fleming zauważył, że pleśń zabija bakterie w jego hodowli. Odkrycie było przypadkowe."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Kto wynalazł w Europie druk z ruchomych czcionek około 1450 roku?",
+      "odpowiedzi": [
+        "Mikołaj Kopernik",
+        "Galileusz",
+        "Johannes Gutenberg",
+        "Tycho Brahe"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Gutenberg wydrukował około 1455 roku słynną Biblię 42-wierszową."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "liczba",
+      "trudnosc": 1,
+      "pytanie": "Ile stopni Celsjusza dzieli temperaturę topnienia lodu od temperatury wrzenia wody pod ciśnieniem normalnym?",
+      "poprawna": 100,
+      "jednostka": "°C",
+      "ciekawostka": "Skala Celsjusza nosi nazwę od szwedzkiego astronoma Andersa Celsjusza."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Kto opatentował dynamit?",
+      "odpowiedzi": [
+        "Thomas Edison",
+        "Alfred Nobel",
+        "Rudolf Diesel",
+        "Werner von Siemens"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Nobel opatentował dynamit w 1867 roku, a z jego majątku ufundowano Nagrody Nobla."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Kto opatentował silnik z samozapłonem, nazwany od swojego nazwiska?",
+      "odpowiedzi": [
+        "Nikola Tesla",
+        "Karl Benz",
+        "Gottlieb Daimler",
+        "Rudolf Diesel"
+      ],
+      "poprawna": 3,
+      "ciekawostka": "Diesel zniknął w 1913 roku na statku płynącym do Anglii."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "Ile atomów tworzy jedną cząsteczkę wody?",
+      "poprawna": 3,
+      "jednostka": "atomy",
+      "ciekawostka": "Cząsteczka wody ma dwa atomy wodoru i jeden atom tlenu."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Słowo „laser” pochodzi od angielskiego skrótu opisującego wzmacnianie światła przez wymuszoną emisję promieniowania.",
+      "poprawna": true,
+      "ciekawostka": "Pierwszy działający laser zbudował Theodore Maiman w 1960 roku."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Którą jednostką mierzy się natężenie prądu elektrycznego?",
+      "odpowiedzi": [
+        "Wolt",
+        "Amper",
+        "Om",
+        "Wat"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Jednostka nosi nazwę od francuskiego fizyka André-Marie Ampère'a."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Za co Albert Einstein otrzymał Nagrodę Nobla?",
+      "odpowiedzi": [
+        "Za efekt fotoelektryczny",
+        "Za teorię względności",
+        "Za teorię strun",
+        "Za odkrycie neutronu"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Nagroda z 1921 roku nie była za teorię względności, choć to ona przyniosła Einsteinowi sławę."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jak nazywa się prawo mówiące, że ciało zanurzone w cieczy traci pozorną masę równą masie wypartej cieczy?",
+      "odpowiedzi": [
+        "Prawo Pascala",
+        "Prawo Archimedesa",
+        "Prawo Ohma",
+        "Prawo Hooke'a"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Archimedes żył w III wieku p.n.e. w Syrakuzach."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Jak nazywa się metoda powielania fragmentów DNA w probówce, używana m.in. w kryminalistyce?",
+      "odpowiedzi": [
+        "PCR",
+        "ELISA",
+        "Chromatografia",
+        "Spektrometria mas"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Metodę opracował Kary Mullis w 1983 roku. Za nią dostał Nagrodę Nobla."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Czym zajmuje się geologia?",
+      "odpowiedzi": [
+        "Budową i historią Ziemi",
+        "Ruchem gwiazd",
+        "Zachowaniem zwierząt",
+        "Budową komórek"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Słowo geologia pochodzi od greckich słów „ge” (Ziemia) i „logos” (nauka)."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "prawda_falsz",
+      "trudnosc": 1,
+      "pytanie": "Stal to stop żelaza z węglem.",
+      "poprawna": true,
+      "ciekawostka": "Zawartość węgla w stali zwykle nie przekracza około 2%."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Miedź przewodzi prąd lepiej niż żelazo.",
+      "poprawna": true,
+      "ciekawostka": "Najlepiej przewodzi prąd srebro, a miedź jest tuż za nim."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "W jakiej jednostce mierzy się energię?",
+      "odpowiedzi": [
+        "Wat",
+        "Dżul",
+        "Om",
+        "Amper"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Nazwa pochodzi od Jamesa Prescotta Joule'a, angielskiego fizyka."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Który pierwiastek jest najlżejszy?",
+      "odpowiedzi": [
+        "Hel",
+        "Wodór",
+        "Lit",
+        "Tlen"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Jądro zwykłego atomu wodoru składa się z jednego protonu."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "Ile okresów ma układ okresowy pierwiastków?",
+      "poprawna": 7,
+      "jednostka": "okresów",
+      "ciekawostka": "Siódmy okres zawiera wiele pierwiastków sztucznych."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jak nazywa się przyrząd do pomiaru ciśnienia atmosferycznego?",
+      "odpowiedzi": [
+        "Termometr",
+        "Barometr",
+        "Higrometr",
+        "Anemometr"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Barometr rtęciowy skonstruował Evangelista Torricelli w 1643 roku."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Jak nazywa się wczesna metoda fotograficzna, w której obraz powstaje na srebrnej płytce?",
+      "odpowiedzi": [
+        "Dagerotyp",
+        "Telegraf",
+        "Fonograf",
+        "Kinetoskop"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Dagerotyp nie ma negatywu, więc każdy egzemplarz jest unikatowy."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Kto wynalazł stetoskop w 1816 roku?",
+      "odpowiedzi": [
+        "Robert Koch",
+        "René Laennec",
+        "Louis Pasteur",
+        "Joseph Lister"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Pierwszy stetoskop był prostą drewnianą rurką."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto opracował proces pasteryzacji, czyli podgrzewania żywności w celu zabicia drobnoustrojów?",
+      "odpowiedzi": [
+        "Louis Pasteur",
+        "Robert Koch",
+        "Ignacy Semmelweis",
+        "Edward Jenner"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Pasteur badał też fermentację wina i piwa."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Który węgierski lekarz zalecał mycie rąk przed porodem, zanim przyjęto to powszechnie?",
+      "odpowiedzi": [
+        "Ignacy Semmelweis",
+        "Joseph Lister",
+        "Edward Jenner",
+        "Paracelsus"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Semmelweis pracował w szpitalu w Wiedniu w połowie XIX wieku."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "prawda_falsz",
+      "trudnosc": 1,
+      "pytanie": "Ołówki zawierają ołów.",
+      "poprawna": false,
+      "ciekawostka": "Wkład ołówka to grafit, czyli odmiana węgla. Nazwa wzięła się z dawnej pomyłki."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Złota folia może być tak cienka, że przepuszcza zielone światło.",
+      "poprawna": true,
+      "ciekawostka": "Złoto jest tak plastyczne, że można z niego wykuć folię o grubości kilkuset atomów."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Komu zawdzięczamy znaczące udoskonalenie maszyny parowej w XVIII wieku?",
+      "odpowiedzi": [
+        "James Watt",
+        "Thomas Edison",
+        "Nikola Tesla",
+        "Samuel Morse"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Jednostka mocy wat nosi nazwę od jego nazwiska."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "W przybliżeniu, z dokładnością do tysięcy: ile kilometrów na sekundę wynosi prędkość światła w próżni?",
+      "poprawna": 300000,
+      "jednostka": "km/s",
+      "ciekawostka": "Światło z Księżyca do Ziemi leci około 1,3 sekundy."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jak nazywa się zasada, że energia nie znika, tylko zmienia formę?",
+      "odpowiedzi": [
+        "Zasada zachowania energii",
+        "Zasada nieoznaczoności",
+        "Zasada Pauliego",
+        "Zasada Dopplera"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Słowo „energia” pochodzi od greckiego „energeia”, czyli działanie."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "Ile liter ma polski alfabet?",
+      "poprawna": 32,
+      "jednostka": "litery",
+      "ciekawostka": "Dziewięć liter polskiego alfabetu ma ogonki lub kreski, np. Ą, Ł czy Ż."
+    },
+    {
+      "kategoria": "Nauka i wynalazki",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Kto jako pierwszy opisał komórki, oglądając pod mikroskopem cienki plasterek korka w 1665 roku?",
+      "odpowiedzi": [
+        "Robert Hooke",
+        "Antonie van Leeuwenhoek",
+        "Galileusz",
+        "Isaac Newton"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Hooke nazwał te pory „komórkami”, bo przypominały mu celki klasztorne."
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "tytul": "Historia Polski",
+  "pytania": [
+    {
+      "kategoria": "Historia Polski",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "W którym roku uchwalono Konstytucję 3 maja?",
+      "odpowiedzi": [
+        "1795",
+        "1791",
+        "1764",
+        "1815"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Była pierwszą nowoczesną konstytucją w Europie, a drugą na świecie po amerykańskiej."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Który władca koronował się w 1025 roku na króla Polski?",
+      "odpowiedzi": [
+        "Mieszko I",
+        "Kazimierz Wielki",
+        "Bolesław Chrobry",
+        "Bolesław Śmiały"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Koronacja odbyła się w Gnieźnie."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jak nazywa się dynastia pierwszych historycznych władców Polski?",
+      "odpowiedzi": [
+        "Jagiellonowie",
+        "Piastowie",
+        "Wazowie",
+        "Habsburgowie"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Według legendy nazwa pochodzi od Piasta Kołodzieja."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "W którym roku zawarto Unię Lubelską?",
+      "poprawna": 1569,
+      "jednostka": "rok",
+      "ciekawostka": "Unia połączyła Koronę i Wielkie Księstwo Litewskie w jedno państwo."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Władysław Jagiełło przyjął chrzest w 1386 roku.",
+      "poprawna": true,
+      "ciekawostka": "W tym samym roku ożenił się z Jadwigą Andegaweńską."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Kto był ostatnim królem z dynastii Jagiellonów?",
+      "odpowiedzi": [
+        "Stefan Batory",
+        "Zygmunt August",
+        "Zygmunt III Waza",
+        "Władysław IV"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Zmarł bezdzietnie w 1572 roku, co zakończyło dynastię."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jakie miasto było stolicą Polski do 1596 roku?",
+      "odpowiedzi": [
+        "Gniezno",
+        "Kraków",
+        "Poznań",
+        "Lublin"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Zygmunt III Waza przeniósł stolicę do Warszawy w 1596 roku."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "W którym roku Jan III Sobieski odsieczył Wiedeń?",
+      "odpowiedzi": [
+        "1663",
+        "1693",
+        "1683",
+        "1672"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Król dowodził wojskami koalicji, która broniła miasta przed armią osmańską."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jak nazywa się wojna Polski z bolszewicką Rosją z lat 1919–1921?",
+      "odpowiedzi": [
+        "Wojna polsko-bolszewicka",
+        "Wojna polsko-szwedzka",
+        "Wojna o Śląsk",
+        "Wojna krymska"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Bitwa Warszawska rozegrała się w sierpniu 1920 roku."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto jako pierwszy otrzymał tytuł Marszałka Polski?",
+      "odpowiedzi": [
+        "Rydz-Śmigły",
+        "Sikorski",
+        "Piłsudski",
+        "Haller"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Tytuł nadano mu w 1920 roku."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Jak nazywa się miasto, w którym w 1921 roku podpisano pokój polsko-radziecki?",
+      "odpowiedzi": [
+        "Mińsk",
+        "Wilno",
+        "Ryga",
+        "Kijów"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Traktat ryski ustalił granicę polsko-radziecką po wojnie z 1920 roku."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "prawda_falsz",
+      "trudnosc": 1,
+      "pytanie": "Polska odzyskała niepodległość 11 listopada 1918 roku.",
+      "poprawna": true,
+      "ciekawostka": "Dziś ten dzień obchodzimy jako Święto Niepodległości."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Kto był pierwszym prezydentem II Rzeczypospolitej?",
+      "odpowiedzi": [
+        "Piłsudski",
+        "Mościcki",
+        "Narutowicz",
+        "Wojciechowski"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Zginął zastrzelony w Warszawie w grudniu 1922 roku."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "liczba",
+      "trudnosc": 1,
+      "pytanie": "W którym roku wybuchło powstanie warszawskie?",
+      "poprawna": 1944,
+      "jednostka": "rok",
+      "ciekawostka": "Powstanie trwało 63 dni."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "W którym roku doszło do pierwszego rozbioru Polski?",
+      "odpowiedzi": [
+        "1793",
+        "1772",
+        "1768",
+        "1795"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Był to pierwszy z trzech rozbiorów Rzeczypospolitej."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "liczba",
+      "trudnosc": 1,
+      "pytanie": "W którym roku Mieszko I przyjął chrzest?",
+      "poprawna": 966,
+      "jednostka": "rok",
+      "ciekawostka": "Chrzest w 966 roku uznaje się za początek państwa polskiego."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jak nazywa się zakon, który w 1226 roku został sprowadzony na Mazowsze przez Konrada Mazowieckiego?",
+      "odpowiedzi": [
+        "Templariusze",
+        "Krzyżacy",
+        "Joannici",
+        "Dominikanie"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Zakon miał bronić pogranicza przed pogańskimi Prusami."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Uniwersytet Jagielloński został założony w 1364 roku.",
+      "poprawna": true,
+      "ciekawostka": "Założył go Kazimierz Wielki, a dziś jest najstarszą uczelnią w Polsce."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Kto był ostatnim królem Polski?",
+      "odpowiedzi": [
+        "August II Mocny",
+        "Stanisław August Poniatowski",
+        "Stefan Batory",
+        "Michał Korybut Wiśniowiecki"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Abdykował w 1795 roku, po trzecim rozbiorze."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "liczba",
+      "trudnosc": 1,
+      "pytanie": "Ile rozbiorów Polski dokonały państwa ościenne?",
+      "poprawna": 3,
+      "jednostka": "rozbiory",
+      "ciekawostka": "Ostatni, w 1795 roku, wymazał Polskę z mapy Europy na 123 lata."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "W którym roku Polska weszła do NATO?",
+      "odpowiedzi": [
+        "2004",
+        "1989",
+        "1995",
+        "1999"
+      ],
+      "poprawna": 3,
+      "ciekawostka": "Do Unii Europejskiej Polska weszła w 2004 roku."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "W którym roku uchwalono obecną Konstytucję RP?",
+      "odpowiedzi": [
+        "1989",
+        "1991",
+        "1997",
+        "2001"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Została zatwierdzona w referendum w maju 1997 roku."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto został pierwszym prezydentem III RP wybranym w wyborach powszechnych?",
+      "odpowiedzi": [
+        "Aleksander Kwaśniewski",
+        "Tadeusz Mazowiecki",
+        "Lech Wałęsa",
+        "Wojciech Jaruzelski"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Wcześniej był jednym z liderów Solidarności."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Jak nazywała się polska waluta w latach 1919–1924?",
+      "odpowiedzi": [
+        "Grosz",
+        "Marka polska",
+        "Talar",
+        "Rubel"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Markę polską zastąpił złoty w 1924 roku."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "prawda_falsz",
+      "trudnosc": 3,
+      "pytanie": "Kazimierz Wielki był ostatnim królem z dynastii Piastów.",
+      "poprawna": true,
+      "ciekawostka": "Zmarł w 1370 roku bezdzietnie, a tron przejął jego siostrzeniec Ludwik Węgierski."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Jak nazywa się unia polsko-litewska zawarta w 1385 roku?",
+      "odpowiedzi": [
+        "Lubelska",
+        "Horodelska",
+        "Krewska",
+        "Hadziacka"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Zawarto ją w zamku w Krewie, dziś na terenie Białorusi."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "W którym roku zamordowano ks. Jerzego Popiełuszkę?",
+      "odpowiedzi": [
+        "1981",
+        "1987",
+        "1984",
+        "1989"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Proces zabójców odbył się w Toruniu w 1985 roku."
+    },
+    {
+      "kategoria": "Historia Polski",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto napisał „Pana Tadeusza”?",
+      "odpowiedzi": [
+        "Juliusz Słowacki",
+        "Adam Mickiewicz",
+        "Cyprian Norwid",
+        "Zygmunt Krasiński"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Pierwsze wydanie ukazało się w Paryżu w 1834 roku."
+    }
+  ]
+}

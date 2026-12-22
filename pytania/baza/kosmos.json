@@ -1,0 +1,360 @@
+{
+  "tytul": "Kosmos",
+  "pytania": [
+    {
+      "kategoria": "Kosmos",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Która gwiazda jest najbliższa Ziemi poza Słońcem?",
+      "odpowiedzi": [
+        "Syriusz",
+        "Proxima Centauri",
+        "Wega",
+        "Betelgeza"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Proxima Centauri leży około 4,2 roku świetlnego od Ziemi."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Która planeta nazywana jest Czerwoną Planetą?",
+      "odpowiedzi": [
+        "Wenus",
+        "Mars",
+        "Jowisz",
+        "Merkury"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Mars ma dwa małe księżyce: Fobosa i Deimosa."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Która planeta ma dobę dłuższą niż swój rok?",
+      "odpowiedzi": [
+        "Wenus",
+        "Mars",
+        "Jowisz",
+        "Ziemia"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Wenus obraca się w przeciwną stronę niż większość planet."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "liczba",
+      "trudnosc": 1,
+      "pytanie": "Ile księżyców ma Ziemia?",
+      "poprawna": 1,
+      "jednostka": "księżyc",
+      "ciekawostka": "Księżyc oddala się od Ziemi o kilka centymetrów rocznie."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto jako pierwszy człowiek poleciał w kosmos?",
+      "odpowiedzi": [
+        "Neil Armstrong",
+        "Jurij Gagarin",
+        "John Glenn",
+        "Aleksiej Leonow"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Gagarin poleciał 12 kwietnia 1961 roku statkiem Wostok 1."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto jako pierwszy stanął na Księżycu?",
+      "odpowiedzi": [
+        "Buzz Aldrin",
+        "Pete Conrad",
+        "Neil Armstrong",
+        "Jurij Gagarin"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Armstrong stanął na Księżycu 20 lipca 1969 roku."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "W którym roku wystrzelono pierwszego sztucznego satelitę Ziemi?",
+      "poprawna": 1957,
+      "jednostka": "rok",
+      "ciekawostka": "Sputnik 1 nadawał sygnał radiowy, który mogli odbierać krótkofalowcy na Ziemi."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jak nazywa się kosmiczny teleskop wyniesiony na orbitę w 1990 roku?",
+      "odpowiedzi": [
+        "Kepler",
+        "Spitzer",
+        "Hubble",
+        "Webb"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Teleskop Hubble'a wyniósł na orbitę prom kosmiczny Discovery."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "prawda_falsz",
+      "trudnosc": 1,
+      "pytanie": "Dźwięk nie rozchodzi się w próżni, bo jest falą mechaniczną.",
+      "poprawna": true,
+      "ciekawostka": "Dlatego w kosmosie nie słychać eksplozji, choć w filmach brzmią głośno."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jak nazywa się pas drobnych ciał między orbitami Marsa i Jowisza?",
+      "odpowiedzi": [
+        "Pas Kuipera",
+        "Pas planetoid",
+        "Obłok Oorta",
+        "Pierścień Saturna"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "W pasie planetoid krąży Ceres, dziś zaliczana do planet karłowatych."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "Ile planet ma Układ Słoneczny według definicji z 2006 roku?",
+      "poprawna": 8,
+      "jednostka": "planet",
+      "ciekawostka": "Od 2006 roku Pluton jest zaliczany do planet karłowatych."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jak nazywa się zjawisko świetlne na niebie w pobliżu biegunów?",
+      "odpowiedzi": [
+        "Halo",
+        "Zorza polarna",
+        "Tęcza",
+        "Miraż"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Zorza powstaje, gdy cząstki ze Słońca zderzają się z atmosferą Ziemi."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "W jądrach gwiazd zachodzi synteza jądrowa, a wodór zamienia się w hel.",
+      "poprawna": true,
+      "ciekawostka": "Dzięki tym reakcjom gwiazdy świecą przez miliardy lat."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Która planeta leży najdalej od Słońca?",
+      "odpowiedzi": [
+        "Uran",
+        "Neptun",
+        "Saturn",
+        "Mars"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Neptun odkryto w 1846 roku, a jego położenie przewidziano z obliczeń matematycznych."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "liczba",
+      "trudnosc": 1,
+      "pytanie": "Ile godzin trwa jeden obrót Ziemi wokół własnej osi (doba słoneczna)?",
+      "poprawna": 24,
+      "jednostka": "godziny",
+      "ciekawostka": "Doba gwiazdowa, mierzona względem gwiazd, trwa około 23 godzin i 56 minut."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jak nazywa się ciało, które wpada w atmosferę i świeci jak „spadająca gwiazda”?",
+      "odpowiedzi": [
+        "Kometa",
+        "Meteor",
+        "Asteroida",
+        "Satelita"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Większość meteorów spala się w atmosferze, zanim dotrze do powierzchni."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jak nazywa się ogromny obłok gazu i pyłu, w którym rodzą się gwiazdy?",
+      "odpowiedzi": [
+        "Pulsar",
+        "Mgławica",
+        "Czarna dziura",
+        "Kometa"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Mgławicę Oriona da się zobaczyć gołym okiem jako rozmytą plamę."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Czarna dziura wciąga wszystko, co znajdzie się w pobliżu, z każdej odległości.",
+      "poprawna": false,
+      "ciekawostka": "Wokół czarnej dziury jest horyzont zdarzeń, poza którym nic nie wraca."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "W przybliżeniu ile milionów kilometrów dzieli Ziemię od Słońca?",
+      "poprawna": 150,
+      "jednostka": "mln km",
+      "ciekawostka": "Światło z Słońca dociera do Ziemi w około 8 minut."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Która planeta ma wyraźnie widoczne pierścienie, złożone głównie z lodu?",
+      "odpowiedzi": [
+        "Jowisz",
+        "Saturn",
+        "Mars",
+        "Wenus"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Pierścienie Saturna są cienkie, ale rozległe."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "Ile księżyców ma Mars?",
+      "poprawna": 2,
+      "jednostka": "księżyce",
+      "ciekawostka": "Fobos i Deimos nazwano od synów Aresa, greckiego odpowiednika Marsa."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Jak nazywa się pierwsza kobieta, która poleciała w kosmos?",
+      "odpowiedzi": [
+        "Swietłana Sawicka",
+        "Walentina Tereszkowa",
+        "Sally Ride",
+        "Mae Jemison"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Tereszkowa poleciała w 1963 roku na statku Wostok 6."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "prawda_falsz",
+      "trudnosc": 1,
+      "pytanie": "Księżyc nie ma własnego światła; świeci odbitym światłem Słońca.",
+      "poprawna": true,
+      "ciekawostka": "Zmiany faz Księżyca wynikają z jego położenia względem Ziemi i Słońca."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Jak nazywała się radziecka, a potem rosyjska stacja kosmiczna działająca w latach 1986–2001?",
+      "odpowiedzi": [
+        "Skylab",
+        "Mir",
+        "Tiangong",
+        "Saljut 1"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Mir po rosyjsku oznacza „pokój” i „świat”."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Który księżyc Saturna ma gęstą atmosferę?",
+      "odpowiedzi": [
+        "Europa",
+        "Tytan",
+        "Ganimedes",
+        "Io"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Atmosfera Tytana składa się w większości z azotu."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Która sonda w 2015 roku przeleciała w pobliżu Plutona?",
+      "odpowiedzi": [
+        "Voyager 1",
+        "Cassini",
+        "New Horizons",
+        "Juno"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "New Horizons przesłała na Ziemię pierwsze szczegółowe zdjęcia Plutona."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "W przybliżeniu ile tysięcy kilometrów dzieli Ziemię od Księżyca?",
+      "poprawna": 384,
+      "jednostka": "tys. km",
+      "ciekawostka": "Światło pokonuje tę odległość w około 1,3 sekundy."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jak nazywa się galaktyka, w której leży Układ Słoneczny?",
+      "odpowiedzi": [
+        "Andromeda",
+        "Droga Mleczna",
+        "Sombrero",
+        "Trójkąt"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Droga Mleczna jest galaktyką spiralną z poprzeczką."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Słońce istnieje od około 4,6 miliarda lat.",
+      "poprawna": true,
+      "ciekawostka": "Słońce świeci dzięki syntezie jądrowej w swoim jądrze."
+    },
+    {
+      "kategoria": "Kosmos",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Kto jako pierwszy opisał heliocentryczny model Układu Słonecznego w dziele „O obrotach sfer niebieskich”?",
+      "odpowiedzi": [
+        "Ptolemeusz",
+        "Mikołaj Kopernik",
+        "Tycho Brahe",
+        "Johannes Kepler"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Kopernik wydał swoje dzieło w 1543 roku, w roku swojej śmierci."
+    }
+  ]
+}

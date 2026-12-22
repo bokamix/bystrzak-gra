@@ -1,0 +1,26 @@
+{
+  "name": "bystrzak",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bystrzak — imprezowy quiz: ekran na telewizorze, gracze na telefonach.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test \"test/*.test.js\"",
+    "e2e": "node test/e2e.js && node test/e2e-pokoje.js",
+    "lektor": "node scripts/lektor.js",
+    "logi": "node scripts/logi.js",
+    "sprawdz": "node scripts/sprawdz-pytania.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
+    "qrcode": "^1.5.4",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^23.0.0"
+  }
+}

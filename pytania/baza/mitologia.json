@@ -1,0 +1,367 @@
+{
+  "tytul": "Mitologia i legendy",
+  "pytania": [
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto w mitologii greckiej był królem bogów?",
+      "odpowiedzi": [
+        "Posejdon",
+        "Zeus",
+        "Hades",
+        "Ares"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Zeus rządził z góry Olimp, najwyższej góry Grecji."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto w mitologii greckiej był bogiem morza?",
+      "odpowiedzi": [
+        "Hades",
+        "Hermes",
+        "Posejdon",
+        "Apollo"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Posejdon władał trójzębem, a jego świętym zwierzęciem był koń."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto w mitologii greckiej władał światem podziemnym?",
+      "odpowiedzi": [
+        "Hefajstos",
+        "Kronos",
+        "Hades",
+        "Ares"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Wejście do jego królestwa strzegł trójgłowy pies."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto w mitologii nordyckiej był bogiem piorunów?",
+      "odpowiedzi": [
+        "Odyn",
+        "Thor",
+        "Loki",
+        "Balder"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Jego młot Mjölnir wracał do ręki po rzuceniu."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "Ilu oczu pozbawił się nordycki bóg Odyn w zamian za mądrość?",
+      "poprawna": 1,
+      "jednostka": "oko",
+      "ciekawostka": "Oddał oko za łyk wody ze studni mądrości Mimira."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Feniks w mitologii greckiej odradzał się z popiołów.",
+      "poprawna": true,
+      "ciekawostka": "Według Herodota feniks miał żyć około 500 lat."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jak nazywa się skrzydlaty koń, który narodził się z krwi Meduzy?",
+      "odpowiedzi": [
+        "Chimera",
+        "Pegaz",
+        "Gryf",
+        "Hydra"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Pegaz powstał, gdy Perseusz ściął Meduzę."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Która bogini była patronką miasta Ateny?",
+      "odpowiedzi": [
+        "Hera",
+        "Atena",
+        "Afrodyta",
+        "Demeter"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Według legendy Atena dała miastu drzewo oliwne, wygrywając spór z Posejdonem."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto otworzył puszkę pełną nieszczęść?",
+      "odpowiedzi": [
+        "Helena",
+        "Pandora",
+        "Penelopa",
+        "Psyche"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Na dnie puszki została nadzieja."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "prawda_falsz",
+      "trudnosc": 1,
+      "pytanie": "Achilles miał słabe miejsce w postaci pięty.",
+      "poprawna": true,
+      "ciekawostka": "Stąd wyrażenie „pięta achillesowa” na czyjś najsłabszy punkt."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jak nazywa się wielogłowy wąż, któremu na miejsce odciętej głowy odrastały nowe?",
+      "odpowiedzi": [
+        "Hydra",
+        "Minotaur",
+        "Chimera",
+        "Gorgona"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Herakles pokonał ją, wypalając rany ogniem, by głowy nie odrastały."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto w labiryncie zabił Minotaura?",
+      "odpowiedzi": [
+        "Herakles",
+        "Perseusz",
+        "Tezeusz",
+        "Jazon"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Ariadna dała mu kłębek nici, dzięki któremu wyszedł z labiryntu."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "liczba",
+      "trudnosc": 3,
+      "pytanie": "Ile prac wykonał Herakles według legendy?",
+      "poprawna": 12,
+      "jednostka": "prac",
+      "ciekawostka": "Zlecił mu je król Eurysteusz."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto w mitologii egipskiej był bogiem słońca?",
+      "odpowiedzi": [
+        "Ozyrys",
+        "Set",
+        "Ra",
+        "Anubis"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Faraonowie uważali się za synów Ra."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Który bóg egipski ma głowę sokoła?",
+      "odpowiedzi": [
+        "Thot",
+        "Anubis",
+        "Horus",
+        "Ptah"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Faraon był uważany za ziemskie wcielenie Horusa."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Kto według dawnych przekazów był bogiem piorunów wśród Słowian?",
+      "odpowiedzi": [
+        "Swarożyc",
+        "Weles",
+        "Perun",
+        "Dadźbóg"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Jego posąg stał w Kijowie za czasów księcia Włodzimierza."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jak nazywa się legendarny założyciel Krakowa?",
+      "odpowiedzi": [
+        "Lech",
+        "Krak",
+        "Piast",
+        "Popiel"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Według legendy na Wawelu mieszkał smok, którego Krak pokonał."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jaki potwór według legendy mieszkał w jaskini pod Wawelem?",
+      "odpowiedzi": [
+        "Wilkołak",
+        "Bazyliszek",
+        "Smok",
+        "Gryf"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Według legendy szewc Skuba pokonał go, podając mu owcę wypchaną siarką."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Kto według legendy założył Gniezno?",
+      "odpowiedzi": [
+        "Krak",
+        "Lech",
+        "Piast",
+        "Wanda"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Według legendy Lech zobaczył tam białego orła, który później stał się godłem Polski."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Kto według legendy został zjedzony przez myszy?",
+      "odpowiedzi": [
+        "Kościej",
+        "Leszek",
+        "Popiel",
+        "Piast"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Według legendy zdarzyło się to w Kruszwicy, gdzie stoi Wieża Popiela."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Syrena z herbu Warszawy trzyma miecz i tarczę.",
+      "poprawna": true,
+      "ciekawostka": "Według legendy syrena broniła rybaków znad Wisły przed chciwym kupcem."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto w mitologii nordyckiej zginął od rzuconej gałązki jemioły?",
+      "odpowiedzi": [
+        "Tyr",
+        "Heimdall",
+        "Balder",
+        "Freyr"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Jego śmierć wywołał podstęp Lokiego."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "Ile światów łączy drzewo Yggdrasil w mitologii nordyckiej?",
+      "poprawna": 9,
+      "jednostka": "światów",
+      "ciekawostka": "Według mitu Yggdrasil stoi w samym centrum wszechświata."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jak nazywa się wilk, który w czasie Ragnaroku połknie Odyna?",
+      "odpowiedzi": [
+        "Garm",
+        "Sleipnir",
+        "Fenrir",
+        "Nidhogg"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Sleipnir to ośmionogi koń Odyna z tej samej mitologii."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Która bogini w mitologii egipskiej była matką Horusa?",
+      "odpowiedzi": [
+        "Hathor",
+        "Izyda",
+        "Maat",
+        "Bastet"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Izyda zebrała rozrzucone ciało Ozyrysa, zabitego przez Seta."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Minotaur miał ciało byka i głowę człowieka.",
+      "poprawna": false,
+      "ciekawostka": "Minotaur był synem królowej Pazyfae i białego byka."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "liczba",
+      "trudnosc": 3,
+      "pytanie": "Ile lat Odyseusz wracał z Troi do Itaki?",
+      "poprawna": 10,
+      "jednostka": "lat",
+      "ciekawostka": "Ta podróż trwała tyle samo, co sama wojna trojańska."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Kto był matką Heraklesa?",
+      "odpowiedzi": [
+        "Hera",
+        "Europa",
+        "Alkmena",
+        "Leda"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Hera przez całe życie prześladowała Heraklesa, bo był dzieckiem Zeusa z inną kobietą."
+    },
+    {
+      "kategoria": "Mitologia i legendy",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Który bohater został przykuty do skały, a orzeł codziennie wyjadał mu wątrobę?",
+      "odpowiedzi": [
+        "Syzyf",
+        "Tantal",
+        "Prometeusz",
+        "Ikarus"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Prometeusz ukradł bogom ogień i dał go ludziom."
+    }
+  ]
+}

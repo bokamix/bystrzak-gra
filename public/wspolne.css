@@ -1,0 +1,103 @@
+/* Bystrzak — wspólna paleta (TV i telefon). Tożsamość wyznacza TV (002): głęboki fiolet nocy + limonkowa
+   „bystrość” + róż i cyjan jako akcenty. Maskotka, logo i ikony: public/grafika/.
+   Kolory odpowiedzi muszą odpowiadać `KOLORY_ODPOWIEDZI` z shared/konfig.js (kształty: ▲ ● ■ ◆ ★ ✚ wg indeksu). */
+:root {
+  --odp-0: #e5484d; /* ▲ */
+  --odp-1: #3e7bfa; /* ● */
+  --odp-2: #f5b700; /* ■ */
+  --odp-3: #2fb36e; /* ◆ */
+  --odp-4: #9b5de5; /* ★ */
+  --odp-5: #ff7a00; /* ✚ */
+
+  /* paleta Bystrzaka (nazwy z TV) */
+  --fiolet-noc: #0a0720;      /* tło najgłębsze */
+  --fiolet: #160d3a;          /* tło */
+  --fiolet-jasny: #6c3df2;    /* ciało maskotki, akcenty */
+  --obrys: #1c0b55;           /* ciemny obrys grafik */
+  --tlo: var(--fiolet-noc);
+  --tlo2: var(--fiolet);
+  --karta: rgba(255, 255, 255, .07);
+  --karta2: rgba(255, 255, 255, .12);
+  --linia: rgba(255, 255, 255, .14);
+  --tekst: #f6f3ff;
+  --przygaszony: #a79fd0;
+  --limonka: #c6ff3d;
+  --roz: #ff3d8b;
+  --cyjan: #33e1ff;
+  --zloto: #ffd23f;
+  --srebro: #d7dcef;
+  --braz: #f0a05a;
+  --zle: #ff5468;
+  --dobrze: #2fd27a;
+
+  /* nazwy używane przez telefon (003) — aliasy tej samej palety */
+  --tlo-2: var(--fiolet);
+  --tlo-karta: #261656;
+  --tekst-2: var(--przygaszony);
+  --akcent: var(--limonka);   /* główne akcje */
+  --akcent-2: var(--roz);     /* wyróżnienia */
+  --akcent-3: var(--cyjan);
+  --szary: #6c6896;
+
+  --promien: 18px;
+  --font: system-ui, -apple-system, "SF Pro Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.odp-0 { --odp: var(--odp-0); }
+.odp-1 { --odp: var(--odp-1); }
+.odp-2 { --odp: var(--odp-2); }
+.odp-3 { --odp: var(--odp-3); }
+.odp-4 { --odp: var(--odp-4); }
+.odp-5 { --odp: var(--odp-5); }
+
+/* ───────── (012) losowanie pułapki na planszy ataków, TV i telefon ─────────
+   --start: opóźnienie wpisu (ujemne po odświeżeniu w trakcie), --los: czas kręcenia. Bazą jest zawsze stan po losowaniu,
+   więc bez animacji (prefers-reduced-motion) od razu widać wynik. Ostatnia z 9 ikon = wylosowana (konfig.ikonyLosowania). */
+.beben { display: inline-block; height: 1.25em; overflow: hidden; line-height: 1.25; text-align: center; }
+.beben > span { display: block; transform: translateY(-10em); animation: beben var(--los, 1s) cubic-bezier(.2, .55, .35, 1) var(--start, 0ms) both; }
+.beben i { display: block; height: 1.25em; font-style: normal; }
+@keyframes beben { from { transform: none; } }
+/* napis znany dopiero po losowaniu; do tego czasu w jego miejscu „???” */
+.po-losie { position: relative; }
+.po-losie > span { display: inline-block; max-width: 100%; animation: poLosie .3s cubic-bezier(.3, 1.7, .5, 1) calc(var(--start, 0ms) + var(--los, 1s)) backwards; }
+@keyframes poLosie { from { opacity: 0; transform: scale(.5); } }
+.po-losie::before { content: "???"; position: absolute; left: 0; right: 0; text-align: center; opacity: 0; animation: przedLosem 1ms calc(var(--start, 0ms) + var(--los, 1s)) backwards; }
+@keyframes przedLosem { from { opacity: .75; } }
+
+/* ───────── maskotka (inline SVG z /grafika/maskotka.svg) — części animowane i nastroje, TV i telefon ───────── */
+.bz-postac { transform-box: view-box; transform-origin: 100px 214px; animation: bzOddech 3.2s ease-in-out infinite; }
+@keyframes bzOddech { 50% { transform: translateY(-3px) scale(1.025, .975); } }
+.bz-powieki ellipse { transform-box: fill-box; transform-origin: 50% 0; transform: scaleY(0); animation: bzMrug 4.6s infinite; }
+.bz-powieki ellipse + ellipse { animation-delay: .03s; }
+@keyframes bzMrug { 0%, 93%, 100% { transform: scaleY(0); } 96% { transform: scaleY(1); } }
+.bz-zrenice { transition: transform .5s cubic-bezier(.3, 1.5, .5, 1); }
+.bz-oczy-radosc, .bz-mysli { opacity: 0; transition: opacity .3s; }
+.bz-skrzydlo-l, .bz-skrzydlo-p, .bz-brew-l, .bz-brew-p { transform-box: view-box; transition: transform .4s; }
+.bz-skrzydlo-l { transform-origin: 54px 126px; }
+.bz-skrzydlo-p { transform-origin: 146px 126px; }
+.bz-brew-l { transform-origin: 69px 65px; } .bz-brew-p { transform-origin: 131px 65px; }
+.bz-iskra { transform-box: fill-box; transform-origin: 50% 50%; animation: bzIskra 3s ease-in-out infinite; }
+@keyframes bzIskra { 50% { transform: rotate(45deg) scale(1.15); } }
+.macha .bz-skrzydlo-p { animation: bzMachaj .55s ease-in-out infinite alternate; }
+@keyframes bzMachaj { from { transform: rotate(-10deg); } to { transform: rotate(-62deg); } }
+.mysli .bz-zrenice { transform: translate(-5px, -8px); }
+.mysli .bz-brew-p { transform: translateY(-7px) rotate(-10deg); }
+.mysli .bz-brew-l { transform: translateY(2px) rotate(4deg); }
+.mysli .bz-mysli { opacity: 1; }
+.mysli .bz-mysli circle { animation: bzKropka 1.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.mysli .bz-mysli circle:nth-child(2) { animation-delay: .25s; } .mysli .bz-mysli circle:nth-child(3) { animation-delay: .5s; }
+@keyframes bzKropka { 50% { transform: scale(.4); opacity: .4; } }
+.mysli .bz-skrzydlo-l { transform: rotate(-38deg); }
+.radosc .bz-zrenice, .radosc .bz-powieki { opacity: 0; }
+.radosc .bz-oczy-radosc { opacity: 1; }
+.radosc .bz-postac { animation: bzSkok .42s cubic-bezier(.3, 0, .5, 1) infinite alternate; }
+.radosc .bz-skrzydlo-l { animation: bzRadoscL .21s ease-in-out infinite alternate; }
+.radosc .bz-skrzydlo-p { animation: bzRadoscP .21s ease-in-out infinite alternate; }
+.radosc .bz-brew-l { transform: translateY(-6px); } .radosc .bz-brew-p { transform: translateY(-6px); }
+@keyframes bzSkok { from { transform: translateY(0) scale(1.04, .96); } to { transform: translateY(-16px) scale(.97, 1.03); } }
+@keyframes bzRadoscL { from { transform: rotate(20deg); } to { transform: rotate(60deg); } }
+@keyframes bzRadoscP { from { transform: rotate(-20deg); } to { transform: rotate(-60deg); } }
+
+.bz-dziob { transform-box: fill-box; transform-origin: 50% 0; }
+.lektor-mowi #maskotka .bz-dziob { animation: bzMow .16s ease-in-out infinite alternate; }
+@keyframes bzMow { to { transform: scale(1.15, .7); } }

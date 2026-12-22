@@ -1,0 +1,46 @@
+/* Bystrzak — pole na kod gry i ekran „Nie ma takiej gry” (011). Wspólne dla strony startowej, TV i telefonu, więc
+   wymiary w em od --pk (na TV 1rem = 1/100 ekranu, na telefonie 16 px). */
+.pk { font-size: var(--pk, 16px); display: flex; flex-direction: column; align-items: stretch; gap: .5em; width: 100%; max-width: 22em; margin: 0 auto; }
+.pk-pudlo { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: .6em; cursor: text; }
+.pk-znak {
+  aspect-ratio: .86; border-radius: .3em; display: grid; place-items: center; overflow: hidden;
+  font-size: 3em; line-height: 1; font-weight: 900; color: #16082e;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .12), rgba(255, 255, 255, .05));
+  box-shadow: inset 0 0 0 .05em var(--linia), inset 0 -.11em 0 rgba(0, 0, 0, .18);
+  transition: box-shadow .15s, background .15s;
+}
+.pk-znak.jest { background: linear-gradient(180deg, #e6ff9c, var(--limonka) 60%); box-shadow: inset 0 -.11em 0 rgba(60, 100, 0, .28), 0 .16em .45em rgba(198, 255, 61, .22); animation: pkZnak .22s cubic-bezier(.3, 1.7, .5, 1); }
+.pk-znak.tu { box-shadow: inset 0 0 0 .065em var(--cyjan), 0 0 .45em rgba(51, 225, 255, .35); }
+.pk-znak.tu:not(.jest)::after { content: ""; width: .06em; height: .75em; border-radius: 1em; background: var(--cyjan); animation: pkKursor 1.1s steps(1) infinite; }
+@keyframes pkZnak { from { transform: scale(.75); } }
+@keyframes pkKursor { 50% { opacity: 0; } }
+.pk-pole { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; border: 0; padding: 0; font-size: max(16px, 1em); /* iOS nie powiększa strony przy ≥16 px */ text-transform: uppercase; cursor: text; -webkit-user-select: text; user-select: text; }
+.pk .pk-uwaga { margin: 0; min-height: 1.4em; font-size: .9em; line-height: 1.4; font-weight: 700; text-align: center; color: var(--zloto); }
+.pk-idz {
+  border: 0; border-radius: 99em; padding: .62em 1em; font: inherit; font-size: 1.5em; font-weight: 900; cursor: pointer;
+  color: #16082e; background: var(--limonka); box-shadow: 0 .28em 0 #7fb31a, 0 .5em 1.5em rgba(198, 255, 61, .3);
+  transition: transform .1s, box-shadow .1s, filter .2s, background .2s, color .2s;
+}
+.pk-idz:hover:not(:disabled) { filter: brightness(1.08); }
+.pk-idz:active:not(:disabled) { transform: translateY(.2em); box-shadow: 0 .08em 0 #7fb31a; }
+.pk-idz:disabled { background: rgba(255, 255, 255, .1); color: var(--przygaszony); box-shadow: none; cursor: default; }
+.pk-idz:focus-visible, .brak-inne:focus-visible { outline: .18em solid var(--cyjan); outline-offset: .2em; }
+
+/* ───────── nie ma takiej gry ───────── */
+.brak-gry {
+  position: fixed; inset: 0; z-index: 60; overflow-y: auto; display: flex; padding: 1.2em 1.2em 2em; font-size: var(--pk, 16px);
+  background: radial-gradient(90% 55% at 50% 0%, #34157e 0%, transparent 70%), radial-gradient(80% 45% at 100% 105%, #4a1150 0%, transparent 65%), var(--tlo);
+  animation: brakWejscie .35s ease-out;
+}
+@keyframes brakWejscie { from { opacity: 0; } }
+.brak-srodek { margin: auto; width: 100%; max-width: 26em; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.brak-maskotka { width: 8.5em; filter: drop-shadow(0 .8em 1.2em rgba(0, 0, 0, .45)); }
+.brak-maskotka svg { display: block; width: 100%; height: auto; overflow: visible; }
+.brak-tytul { margin: .35em 0 .25em; font-size: 2em; font-weight: 900; letter-spacing: -.02em; line-height: 1.1; text-wrap: balance; }
+.brak-opis { margin: 0 0 1.3em; font-size: 1.1em; line-height: 1.4; color: #cfc8f0; text-wrap: balance; }
+.brak-opis b { color: var(--roz); font-weight: 900; letter-spacing: .06em; }
+.brak-inne { margin-top: 1.3em; padding: .5em 1em; font-size: 1.05em; font-weight: 800; color: var(--cyjan); text-decoration: none; border-radius: 99em; }
+.brak-inne:hover { text-decoration: underline; }
+.brak-nowa { display: block; width: 100%; max-width: 14.7em; text-decoration: none; }
+.brak-albo { margin: 1.5em 0 .7em; color: var(--przygaszony); font-weight: 700; }
+@media (prefers-reduced-motion: reduce) { .pk-znak, .brak-gry { animation: none !important; } }

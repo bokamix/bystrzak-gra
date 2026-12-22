@@ -1,0 +1,15 @@
+{
+  "rodzaj": "wiekszosc",
+  "tytul": "Jak większość — przykłady",
+  "pytania": [
+    { "pytanie": "Karp czy pierogi?", "opcje": ["Karp", "Pierogi"] },
+    { "pytanie": "Choinka żywa czy sztuczna?", "opcje": ["Żywa", "Sztuczna"] },
+    { "pytanie": "Najlepszy prezent pod choinkę?", "opcje": ["Skarpetki", "Książka", "Gra planszowa", "Słodycze"] },
+    { "pytanie": "Kiedy otwieramy prezenty?", "opcje": ["Zaraz po kolacji", "Po pasterce", "Rano 25 grudnia"] },
+    { "pytanie": "Barszcz z uszkami czy zupa grzybowa?", "opcje": ["Barszcz z uszkami", "Zupa grzybowa"] },
+    { "pytanie": "Wakacje: góry czy morze?", "opcje": ["Góry", "Morze"] },
+    { "pytanie": "Najlepsza pora roku?", "opcje": ["Wiosna", "Lato", "Jesień", "Zima"] },
+    { "pytanie": "Pies czy kot?", "opcje": ["Pies", "Kot"] },
+    { "pytanie": "Pizza z ananasem?", "opcje": ["Tak, pyszna", "Nigdy w życiu"] }
+  ]
+}

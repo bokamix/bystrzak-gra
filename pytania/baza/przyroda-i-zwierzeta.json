@@ -1,0 +1,370 @@
+{
+  "tytul": "Przyroda i zwierzęta",
+  "pytania": [
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Które zwierzę jest najszybsze na lądzie?",
+      "odpowiedzi": [
+        "Lew",
+        "Gepard",
+        "Antylopa",
+        "Koń"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Gepard na krótkim dystansie rozwija prędkość około 100 km/h."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Gdzie żyje większość gatunków pingwinów?",
+      "odpowiedzi": [
+        "Na Arktyce",
+        "Na półkuli południowej",
+        "Na Syberii",
+        "W Amazonii"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Pingwiny mieszkają na półkuli południowej, a niedźwiedzie polarne na północnej."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "liczba",
+      "trudnosc": 1,
+      "pytanie": "Ile nóg ma pająk?",
+      "poprawna": 8,
+      "jednostka": "nóg",
+      "ciekawostka": "Pająki nie są owadami, bo owady mają sześć nóg."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Która roślina ma liście zamykające się jak pułapka na owady?",
+      "odpowiedzi": [
+        "Mniszek",
+        "Muchołówka",
+        "Stokrotka",
+        "Fiołek"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Liście muchołówki zamykają się dopiero po dwukrotnym dotknięciu włosków."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Które zwierzę ma trąbę będącą wydłużonym nosem i górną wargą?",
+      "odpowiedzi": [
+        "Hipopotam",
+        "Żyrafa",
+        "Słoń",
+        "Nosorożec"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Trąba słonia nie zawiera kości."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Bambus należy do rodziny traw.",
+      "poprawna": true,
+      "ciekawostka": "Niektóre gatunki bambusa potrafią urosnąć kilkadziesiąt centymetrów w ciągu doby."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Który ssak z Australii składa jaja i ma dziób podobny do kaczego?",
+      "odpowiedzi": [
+        "Koala",
+        "Dziobak",
+        "Wombat",
+        "Kangur"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Samce dziobaka mają jad w tylnych nogach."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Do jakiej grupy zwierząt należy koala?",
+      "odpowiedzi": [
+        "Torbacze",
+        "Niedźwiedzie",
+        "Gryzonie",
+        "Naczelne"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Koala należy do torbaczy, podobnie jak kangur."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jak nazywa się zimowy sen wielu zwierząt, podczas którego obniża się temperatura ciała?",
+      "odpowiedzi": [
+        "Migracja",
+        "Hibernacja",
+        "Mutacja",
+        "Symbioza"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Słowo „hibernacja” pochodzi od łacińskiego „hibernus”, czyli zimowy."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Który owad wytwarza miód?",
+      "odpowiedzi": [
+        "Mrówka",
+        "Pszczoła miodna",
+        "Ważka",
+        "Żuk"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Pszczoły zbierają nektar i odparowują z niego wodę, tworząc miód."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "Ile palców ma koń na każdej nodze?",
+      "poprawna": 1,
+      "jednostka": "palec",
+      "ciekawostka": "Kopyto konia to zmodyfikowany palec środkowy."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Który ssak potrafi aktywnie latać?",
+      "odpowiedzi": [
+        "Wiewiórka latająca",
+        "Nietoperz",
+        "Lis",
+        "Jeż"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Nietoperze orientują się w przestrzeni dzięki echolokacji."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Co wielbłąd magazynuje w garbie?",
+      "odpowiedzi": [
+        "Wodę",
+        "Tłuszcz",
+        "Sól",
+        "Powietrze"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Garb wielbłąda to zapas tłuszczu, a nie wody."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Który ptak wędrowny często gnieździ się na dachach i słupach w Polsce?",
+      "odpowiedzi": [
+        "Sowa",
+        "Bocian biały",
+        "Kukułka",
+        "Dzięcioł"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Bociany wracają do Polski na wiosnę z zimowisk w Afryce."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "liczba",
+      "trudnosc": 1,
+      "pytanie": "Ile odnóży ma owad?",
+      "poprawna": 6,
+      "jednostka": "odnóży",
+      "ciekawostka": "Owady mają trzy pary odnóży, przyczepionych do tułowia."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jaki barwnik nadaje liściom zieloną barwę?",
+      "odpowiedzi": [
+        "Karoten",
+        "Chlorofil",
+        "Antocyjan",
+        "Ksantofil"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Jesienią chlorofil się rozkłada i widać żółte oraz pomarańczowe barwniki."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "prawda_falsz",
+      "trudnosc": 1,
+      "pytanie": "Foki i morsy są ssakami.",
+      "poprawna": true,
+      "ciekawostka": "Foki oddychają powietrzem i mogą długo wstrzymywać oddech pod wodą."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Który las tropikalny leży głównie w Brazylii?",
+      "odpowiedzi": [
+        "Kongo",
+        "Amazonia",
+        "Borneo",
+        "Daintree"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Ponad połowa dorzecza Amazonki leży w Brazylii."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jak nazywa się współżycie dwóch organizmów, z którego obie strony czerpią korzyść?",
+      "odpowiedzi": [
+        "Konkurencja",
+        "Symbioza",
+        "Drapieżnictwo",
+        "Migracja"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Porosty to symbioza grzyba i glonów lub sinic."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Z czego zbudowany jest szkielet rekina?",
+      "odpowiedzi": [
+        "Z kości",
+        "Z chrząstki",
+        "Z łusek",
+        "Z keratyny"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Szkielet rekina jest chrzęstny, tak jak nasz nos i małżowiny uszne."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "Ile ramion ma ośmiornica?",
+      "poprawna": 8,
+      "jednostka": "ramion",
+      "ciekawostka": "Przyssawki na ramionach ośmiornicy wyczuwają dotyk i smak."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Który morski ssak ma długi kieł przypominający róg?",
+      "odpowiedzi": [
+        "Morświn",
+        "Narwal",
+        "Orka",
+        "Delfin"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Kieł narwala to przerośnięty ząb, który może mieć ponad dwa metry."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "prawda_falsz",
+      "trudnosc": 3,
+      "pytanie": "Ptaki mają zęby.",
+      "poprawna": false,
+      "ciekawostka": "Dziób ptaków pokrywa rogowa osłona, a nie zęby."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Jakiego koloru jest krew ośmiornicy?",
+      "odpowiedzi": [
+        "Czerwonego",
+        "Niebieskiego",
+        "Zielonego",
+        "Żółtego"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Niebieski kolor krwi ośmiornicy zawdzięcza miedzi zawartej w hemocyjaninie."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Czym żywi się panda wielka przez większość dnia?",
+      "odpowiedzi": [
+        "Mięsem",
+        "Bambusem",
+        "Rybami",
+        "Owocami"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Pandy wielkie mają przewód pokarmowy mięsożercy, ale jedzą głównie bambus."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "Ile zębów ma dorosły pies?",
+      "poprawna": 42,
+      "jednostka": "zęby",
+      "ciekawostka": "Szczenięta mają zwykle 28 zębów mlecznych."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Która część rośliny odpowiada głównie za fotosyntezę?",
+      "odpowiedzi": [
+        "Korzeń",
+        "Liść",
+        "Łodyga",
+        "Kwiat"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Chlorofil w liściach pochłania światło, z którego roślina wytwarza cukry."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Wszystkie grzyby są roślinami.",
+      "poprawna": false,
+      "ciekawostka": "Genetycznie grzyby są bliżej zwierząt niż roślin."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Które zwierzę potrafi zmieniać barwę skóry i ma oczy poruszające się niezależnie od siebie?",
+      "odpowiedzi": [
+        "Kret",
+        "Kameleon",
+        "Jeż",
+        "Bóbr"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Oczy kameleona mogą patrzeć w dwóch różnych kierunkach jednocześnie."
+    },
+    {
+      "kategoria": "Przyroda i zwierzęta",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Żyrafa ma w szyi tyle samo kręgów co człowiek.",
+      "poprawna": true,
+      "ciekawostka": "Żyrafy mają siedem kręgów szyjnych, tak jak ludzie, ale każdy z nich jest wydłużony."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#0a0720">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<title>Bystrzak</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/wspolne.css">
+<link rel="stylesheet" href="/pokoj.css">
+<link rel="stylesheet" href="/telefon.css">
+</head>
+<body>
+<div id="aplikacja">
+  <header id="pasek" hidden>
+    <span id="pasek-awatar" class="pasek-awatar"></span>
+    <span id="pasek-imie" class="pasek-imie"></span>
+    <span id="pasek-punkty" class="pasek-punkty"></span>
+    <button id="pasek-pauza" class="pasek-pauza" type="button" aria-label="Pauza" hidden>⏸</button>
+  </header>
+  <div id="czas" class="czas" hidden><div id="czas-pasek" class="czas-pasek"></div></div>
+  <main id="ekran"></main>
+</div>
+<div id="lacze" class="lacze" hidden><span class="lacze-kropka"></span>Łączę…</div>
+<div id="komunikat" class="komunikat" hidden></div>
+<!-- (021) temat pytania do rundy graczy — poza #ekran, więc zmiana ekranu nie gubi wpisanego tekstu -->
+<section id="temat" class="temat-dok" hidden aria-live="polite">
+  <div id="temat-status" class="temat-chip temat-status" hidden></div>
+  <button id="temat-otworz" class="temat-chip" type="button">💡 Wymyśl temat pytania</button>
+  <form id="temat-arkusz" class="temat-arkusz" hidden autocomplete="off">
+    <h3 class="ta-tytul">Wymyśl temat pytania dla wszystkich</h3>
+    <p class="ta-pod">Bystrzak ułoży z niego pytanie do rundy graczy. Raz na grę.</p>
+    <input id="temat-pole" class="ta-pole" type="text" maxlength="40" enterkeyhint="send"
+      placeholder="np. Wiedźmin, F1, pierogi" aria-label="Temat pytania">
+    <div class="ta-przyciski">
+      <button id="temat-anuluj" class="ta-anuluj" type="button">Nie teraz</button>
+      <button id="temat-wyslij" class="ta-wyslij" type="submit">Wyślij ✓</button>
+    </div>
+  </form>
+</section>
+<section id="pauza" class="pauza-zaslona" hidden aria-live="assertive">
+  <div class="pz-ikona" aria-hidden="true">⏸</div>
+  <h2 class="pz-tytul">Pauza</h2>
+  <p id="pauza-kto" class="pz-kto"></p>
+  <div id="pauza-licznik" class="pz-licznik" hidden></div>
+  <button id="pauza-wznow" class="pz-wznow" type="button" hidden>▶ Gramy dalej</button>
+  <p id="pauza-info" class="pz-info">Pytanie wróci po wznowieniu</p>
+</section>
+<noscript>Bystrzak potrzebuje włączonego JavaScriptu.</noscript>
+<script src="/shared/konfig.js"></script>
+<script src="/pokoj.js"></script>
+<script src="/telefon.js"></script>
+</body>
+</html>

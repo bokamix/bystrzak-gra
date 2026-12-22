@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 200" role="img" aria-label="Bystrzak">
+  <!-- Logo Bystrzaka: gruby napis z gradientem, ciemnym obrysem, cieniem 3D i iskrą. Oryginalny projekt (zadanie 002). -->
+  <defs>
+    <linearGradient id="lgWypelnienie" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#e9ff9a"/>
+      <stop offset=".62" stop-color="#c6ff3d"/><stop offset="1" stop-color="#33e1ff"/>
+    </linearGradient>
+    <linearGradient id="lgPolysk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lgIskra" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe680"/><stop offset="1" stop-color="#ff3d8b"/>
+    </linearGradient>
+  </defs>
+  <g font-family="system-ui, -apple-system, 'SF Pro Display', 'Segoe UI', Roboto, Arial, sans-serif" font-weight="900" font-size="150" letter-spacing="-6">
+    <text x="22" y="168" textLength="600" lengthAdjust="spacingAndGlyphs" fill="#140838" stroke="#140838" stroke-width="22" stroke-linejoin="round">Bystrzak</text>
+    <text x="22" y="156" textLength="600" lengthAdjust="spacingAndGlyphs" fill="url(#lgWypelnienie)" stroke="#1c0b55" stroke-width="12" stroke-linejoin="round" paint-order="stroke">Bystrzak</text>
+    <text x="22" y="156" textLength="600" lengthAdjust="spacingAndGlyphs" fill="url(#lgPolysk)">Bystrzak</text>
+  </g>
+  <path d="M655 14 L665 44 L695 54 L665 64 L655 94 L645 64 L615 54 L645 44 Z" fill="url(#lgIskra)" stroke="#1c0b55" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="622" cy="104" r="9" fill="#33e1ff" stroke="#1c0b55" stroke-width="4"/>
+</svg>

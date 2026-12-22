@@ -1,0 +1,361 @@
+{
+  "tytul": "Geografia świata",
+  "pytania": [
+    {
+      "kategoria": "Geografia świata",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Przez które miasto przepływa Tamiza?",
+      "odpowiedzi": [
+        "Paryż",
+        "Londyn",
+        "Berlin",
+        "Madryt"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Most Tower Bridge w Londynie otwarto w 1894 roku, a jego zwodzone przęsła otwierają się dla statków."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jak nazywa się archipelag na południu Ameryki Południowej, przez który przepływa Cieśnina Magellana?",
+      "odpowiedzi": [
+        "Falklandy",
+        "Ziemia Ognista",
+        "Galapagos",
+        "Chiloé"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Ferdynand Magellan przepłynął tę cieśninę w 1520 roku, szukając przejścia na zachód."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "prawda_falsz",
+      "trudnosc": 1,
+      "pytanie": "Ocean Atlantycki jest największym oceanem na świecie.",
+      "poprawna": false,
+      "ciekawostka": "Największy jest Ocean Spokojny. Zajmuje ponad 30 procent powierzchni Ziemi."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Która cieśnina oddziela Europę od Afryki na zachodzie?",
+      "odpowiedzi": [
+        "Bosfor",
+        "Cieśnina Gibraltarska",
+        "Ormuz",
+        "Malakka"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Po północnej stronie cieśniny leży Hiszpania, a po południowej Maroko."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Przez który kanał łączy się Morze Śródziemne z Morzem Czerwonym?",
+      "odpowiedzi": [
+        "Kanał Kiloński",
+        "Kanał Sueski",
+        "Kanał Panamski",
+        "Kanał Korynthu"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Kanał Sueski otwarto w 1869 roku. Skraca drogę morską między Europą a Azją o tysiące kilometrów."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jak nazywa się najgłębsze jezioro świata?",
+      "odpowiedzi": [
+        "Tanganika",
+        "Wiktorii",
+        "Bajkał",
+        "Superior"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Maksymalna głębokość Bajkału przekracza 1600 metrów."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Która rzeka przepływa przez Kair?",
+      "odpowiedzi": [
+        "Tygrys",
+        "Nil",
+        "Jangcy",
+        "Ganges"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Nil płynie na północ i tworzy żyzną deltę, która przez tysiąclecia karmiła starożytny Egipt."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "Ile państw leży na kontynencie Ameryki Południowej?",
+      "poprawna": 12,
+      "jednostka": "państw",
+      "ciekawostka": "Brazylia zajmuje blisko połowę powierzchni całego kontynentu."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "prawda_falsz",
+      "trudnosc": 1,
+      "pytanie": "Grenlandia jest częścią Królestwa Danii.",
+      "poprawna": true,
+      "ciekawostka": "Grenlandia to największa wyspa świata, która nie jest kontynentem."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Która wyspa jest największą wyspą Japonii?",
+      "odpowiedzi": [
+        "Hokkaido",
+        "Kiusiu",
+        "Honsiu",
+        "Shikoku"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Honsiu jest większe od wyspy Wielka Brytania."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "W którym oceanie leży Wyspa Wielkanocna?",
+      "odpowiedzi": [
+        "Atlantyckim",
+        "Spokojnym",
+        "Indyjskim",
+        "Arktycznym"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Na wyspie stoi około 900 posągów moai, wykutych z wulkanicznego tufu."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Antarktyda jest najzimniejszym kontynentem na Ziemi.",
+      "poprawna": true,
+      "ciekawostka": "Najniższą temperaturę na Ziemi zmierzono na stacji Wostok w 1983 roku: minus 89,2 °C."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Która pustynia jest największą gorącą pustynią świata?",
+      "odpowiedzi": [
+        "Kalahari",
+        "Gobi",
+        "Sahara",
+        "Namib"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Sahara zajmuje powierzchnię porównywalną ze Stanami Zjednoczonymi."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Jak nazywa się najwyższy wodospad świata?",
+      "odpowiedzi": [
+        "Niagara",
+        "Salto Ángel",
+        "Wiktorii",
+        "Iguazú"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Wodospad leży w Wenezueli, a jego woda spada z wysokości ponad 900 metrów."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "Ile jezior tworzy grupę Wielkich Jezior w Ameryce Północnej?",
+      "poprawna": 5,
+      "jednostka": "jezior",
+      "ciekawostka": "Jezioro Górne jest największe z nich i zarazem największe słodkowodne jezioro świata pod względem powierzchni."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Który kontynent jest najmniejszy powierzchnią?",
+      "odpowiedzi": [
+        "Europa",
+        "Antarktyda",
+        "Australia",
+        "Ameryka Południowa"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Australia jest jednocześnie kontynentem i państwem."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Która rzeka płynie przez Paryż?",
+      "odpowiedzi": [
+        "Loara",
+        "Sekwana",
+        "Ren",
+        "Rodan"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Paryż leży po obu brzegach Sekwany, a rzeka dzieli miasto na część lewobrzeżną i prawobrzeżną."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Które morze oddziela Półwysep Apeniński od Bałkanów?",
+      "odpowiedzi": [
+        "Egejskie",
+        "Tyrreńskie",
+        "Adriatyckie",
+        "Czarne"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Po zachodniej stronie Adriatyku leżą Włochy, a po wschodniej Chorwacja."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "prawda_falsz",
+      "trudnosc": 1,
+      "pytanie": "Madagaskar jest największą wyspą Afryki.",
+      "poprawna": true,
+      "ciekawostka": "Na Madagaskarze żyje wiele gatunków, których nie spotkamy nigdzie indziej na świecie, m.in. lemury."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Która góra jest najwyższa w Ameryce Południowej?",
+      "odpowiedzi": [
+        "Ojos del Salado",
+        "Aconcagua",
+        "Chimborazo",
+        "Huascarán"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Aconcagua leży w Andach, po argentyńskiej stronie granicy z Chile."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Które państwo wyspiarskie leży na południe od Sycylii?",
+      "odpowiedzi": [
+        "Cypr",
+        "Korsyka",
+        "Malta",
+        "Sardynia"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Malta jest najmniejszym państwem Unii Europejskiej pod względem powierzchni."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "liczba",
+      "trudnosc": 1,
+      "pytanie": "Z ilu państw graniczą Niemcy?",
+      "poprawna": 9,
+      "jednostka": "państw",
+      "ciekawostka": "Niemcy mają granicę z dziewięcioma państwami, w tym z Polską."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jak nazywa się największe jezioro Afryki?",
+      "odpowiedzi": [
+        "Tanganika",
+        "Turkana",
+        "Wiktorii",
+        "Malawi"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Jezioro Wiktorii dzieli się między Ugandę, Kenię i Tanzanię."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "prawda_falsz",
+      "trudnosc": 3,
+      "pytanie": "Płaskowyż Tybetański jest najwyższym płaskowyżem świata.",
+      "poprawna": true,
+      "ciekawostka": "Nazywany „Dachem świata”, leży średnio na wysokości około 4500 metrów."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Jak nazywa się półwysep, na którym leżą Hiszpania i Portugalia?",
+      "odpowiedzi": [
+        "Skandynawski",
+        "Apeniński",
+        "Iberyjski",
+        "Bałkański"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Na Półwyspie Iberyjskim leżą też Andora i Gibraltar, czyli terytorium brytyjskie."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Jak nazywa się najgłębszy rów oceaniczny?",
+      "odpowiedzi": [
+        "Rów Tonga",
+        "Rów Mariański",
+        "Rów Kermadec",
+        "Rów Filipiński"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Najgłębszy punkt rowu, Challenger Deep, leży około 11 000 metrów pod powierzchnią."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "Ile państw ma wybrzeże Morza Bałtyckiego?",
+      "poprawna": 9,
+      "jednostka": "państw",
+      "ciekawostka": "Rosja ma dostęp do Bałtyku dzięki obwodowi kaliningradzkiemu."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Które morze leży na północ od Turcji?",
+      "odpowiedzi": [
+        "Egejskie",
+        "Śródziemne",
+        "Czarne",
+        "Kaspijskie"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "W głębszych warstwach Morza Czarnego prawie nie ma tlenu."
+    },
+    {
+      "kategoria": "Geografia świata",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Która rzeka przepływa przez Bagdad?",
+      "odpowiedzi": [
+        "Eufrat",
+        "Tygrys",
+        "Jordan",
+        "Nil"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Tygrys i Eufrat wyznaczały kolebkę Mezopotamii, jednej z pierwszych cywilizacji świata."
+    }
+  ]
+}

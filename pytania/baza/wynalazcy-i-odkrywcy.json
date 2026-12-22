@@ -1,0 +1,480 @@
+{
+  "tytul": "Wynalazcy i odkrywcy",
+  "pytania": [
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Który norweski polarnik jako pierwszy dotarł na biegun południowy w 1911 roku?",
+      "odpowiedzi": [
+        "Nansen",
+        "Peary",
+        "Amundsen",
+        "Livingstone"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Jego wyprawa dotarła na biegun około pięciu tygodni przed ekspedycją Roberta Scotta."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Który pilot jako pierwszy samotnie przeleciał bez lądowania nad Atlantykiem w 1927 roku?",
+      "odpowiedzi": [
+        "Amelia Earhart",
+        "Charles Lindbergh",
+        "Wiley Post",
+        "Roald Amundsen"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Lot z Nowego Jorku do Paryża trwał około 33 godzin."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto opatentował telefon w 1876 roku?",
+      "odpowiedzi": [
+        "Thomas Edison",
+        "Alexander Graham Bell",
+        "Guglielmo Marconi",
+        "Samuel Morse"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Pierwsze zdanie przekazane przez telefon skierowano do jego asystenta, Thomasa Watsona."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto w 1895 roku odkrył promieniowanie rentgenowskie?",
+      "odpowiedzi": [
+        "Ernest Rutherford",
+        "Henri Becquerel",
+        "Wilhelm Röntgen",
+        "Maria Skłodowska-Curie"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Pierwsze zdjęcie rentgenowskie przedstawiało dłoń jego żony z obrączką."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Kto w 1865 roku zaproponował pierścieniową budowę cząsteczki benzenu?",
+      "odpowiedzi": [
+        "Dmitrij Mendelejew",
+        "August Kekulé",
+        "Robert Bunsen",
+        "Louis Pasteur"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Według anegdoty pomysł przyszedł mu we śnie: wąż chwytający własny ogon."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto skonstruował pierwsze ogniwo elektryczne, zwane stosem?",
+      "odpowiedzi": [
+        "Michael Faraday",
+        "Luigi Galvani",
+        "Alessandro Volta",
+        "André-Marie Ampère"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Jednostka napięcia elektrycznego nosi jego nazwisko."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Który portugalski żeglarz jako pierwszy opłynął Przylądek Dobrej Nadziei w 1488 roku?",
+      "odpowiedzi": [
+        "Vasco da Gama",
+        "Bartolomeu Dias",
+        "Ferdynand Magellan",
+        "Krzysztof Kolumb"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Dias nazwał przylądek Przylądkiem Burz, a król Portugalii zmienił tę nazwę na Przylądek Dobrej Nadziei."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto opracował pierwszą szczepionkę przeciw ospie?",
+      "odpowiedzi": [
+        "Robert Koch",
+        "Joseph Lister",
+        "Edward Jenner",
+        "Gregor Mendel"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Światowa Organizacja Zdrowia ogłosiła wyeliminowanie ospy na świecie w 1980 roku."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "liczba",
+      "trudnosc": 1,
+      "pytanie": "W którym roku Robert Koch odkrył prątka gruźlicy?",
+      "poprawna": 1882,
+      "jednostka": "rok",
+      "ciekawostka": "Za badania nad gruźlicą otrzymał Nagrodę Nobla w dziedzinie medycyny w 1905 roku."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "W którym roku Guglielmo Marconi przesłał sygnał radiowy przez Atlantyk?",
+      "poprawna": 1901,
+      "jednostka": "rok",
+      "ciekawostka": "Sygnał, litera S alfabetu Morse'a, przebył drogę z Kornwalii do Nowej Fundlandii."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "prawda_falsz",
+      "trudnosc": 1,
+      "pytanie": "Thomas Edison wynalazł maszynę parową.",
+      "poprawna": false,
+      "ciekawostka": "Maszynę parową udoskonalano już w XVIII wieku, a Edison zasłynął żarówką i fonografem."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Który pierwiastek odkryli Maria i Piotr Curie, nazywając go na cześć Polski?",
+      "odpowiedzi": [
+        "Frans",
+        "Polon",
+        "German",
+        "Ameryk"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Nazwa pochodzi od łacińskiej nazwy Polski, czyli Polonia."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto ułożył układ okresowy pierwiastków w 1869 roku?",
+      "odpowiedzi": [
+        "Antoine Lavoisier",
+        "Dmitrij Mendelejew",
+        "John Dalton",
+        "Robert Boyle"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "W swojej tabeli zostawił puste miejsca i przewidział właściwości pierwiastków, których jeszcze nie znano."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Kto zbudował pierwszy reaktor jądrowy, uruchomiony w 1942 roku?",
+      "odpowiedzi": [
+        "Niels Bohr",
+        "Enrico Fermi",
+        "Maria Skłodowska-Curie",
+        "J. Robert Oppenheimer"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Reaktor CP-1 ruszył pod trybunami stadionu Uniwersytetu w Chicago."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Kto w 1846 roku opatentował w Stanach Zjednoczonych maszynę do szycia?",
+      "odpowiedzi": [
+        "Isaac Singer",
+        "Elias Howe",
+        "Thomas Edison",
+        "Samuel Colt"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Maszyny do szycia powstawały w Europie już wcześniej, ale patent Howe'a dotyczył konstrukcji z igłą z uchem na końcu."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Kto w 1932 roku odkrył neutron?",
+      "odpowiedzi": [
+        "James Chadwick",
+        "Joseph John Thomson",
+        "Niels Bohr",
+        "Maria Skłodowska-Curie"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Neutron nie ma ładunku elektrycznego, dlatego trudno go było wykryć."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto w 1897 roku odkrył elektron?",
+      "odpowiedzi": [
+        "Max Planck",
+        "Ernest Rutherford",
+        "Joseph John Thomson",
+        "Albert Einstein"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Badał promienie katodowe w szklanej rurze próżniowej."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "prawda_falsz",
+      "trudnosc": 3,
+      "pytanie": "Roald Amundsen jako pierwszy przepłynął statkiem Przejście Północno-Zachodnie.",
+      "poprawna": true,
+      "ciekawostka": "Rejs statkiem „Gjøa” w latach 1903–1906 trwał około trzech lat."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Galileusz wynalazł teleskop.",
+      "poprawna": false,
+      "ciekawostka": "Zgłoszenie patentowe na teleskop złożył w 1608 roku Hans Lippershey, a Galileusz udoskonalił jego konstrukcję."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Który brytyjski żeglarz jako pierwszy Europejczyk dotarł na Hawaje w 1778 roku?",
+      "odpowiedzi": [
+        "Abel Tasman",
+        "James Cook",
+        "Vasco da Gama",
+        "Bartolomeu Dias"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Na jednej z wysp zginął w 1779 roku podczas starcia z mieszkańcami."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Który holenderski żeglarz jako pierwszy Europejczyk dotarł do Nowej Zelandii w 1642 roku?",
+      "odpowiedzi": [
+        "Willem Barentsz",
+        "Abel Tasman",
+        "Jan Pieterszoon Coen",
+        "Cornelis Houtman"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Maorysi zamieszkiwali te wyspy na długo przed jego przybyciem."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto w 1871 roku odnalazł w Afryce Davida Livingstone'a?",
+      "odpowiedzi": [
+        "Henry Morton Stanley",
+        "Richard Burton",
+        "John Speke",
+        "Mungo Park"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Spotkanie odbyło się nad jeziorem Tanganika, w mieście Ujiji."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Kto w 1801 roku odkrył planetoidę Ceres?",
+      "odpowiedzi": [
+        "Johannes Kepler",
+        "Giuseppe Piazzi",
+        "Tycho Brahe",
+        "Galileusz"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Ceres była pierwszą odkrytą planetoidą, a dziś zalicza się ją do planet karłowatych."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Kto za pomocą elektrolizy wyodrębnił w 1807 roku sód i potas?",
+      "odpowiedzi": [
+        "Michael Faraday",
+        "Humphry Davy",
+        "Antoine Lavoisier",
+        "John Dalton"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Ten brytyjski chemik odkrył także kilka innych pierwiastków, używając prądu elektrycznego."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Na jakim statku Karol Darwin odbył podróż dookoła świata?",
+      "odpowiedzi": [
+        "Santa Maria",
+        "Beagle",
+        "Endeavour",
+        "Victoria"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Podróż trwała prawie pięć lat i zainspirowała jego teorię ewolucji."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Kto przeprowadzał doświadczenia z krzyżowaniem grochu i zapoczątkował genetykę?",
+      "odpowiedzi": [
+        "Gregor Mendel",
+        "Karol Darwin",
+        "Louis Pasteur",
+        "Jean-Baptiste Lamarck"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Eksperymenty przeprowadzał w ogrodzie klasztornym w Brnie."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "W którym roku Karol Darwin opublikował „O powstawaniu gatunków”?",
+      "poprawna": 1859,
+      "jednostka": "rok",
+      "ciekawostka": "Pierwszy nakład tej książki został szybko wyprzedany."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "W którym roku bracia Lumière zaprezentowali publiczny pokaz filmowy w Paryżu?",
+      "poprawna": 1895,
+      "jednostka": "rok",
+      "ciekawostka": "Pokaz odbył się w paryskim Grand Café."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "W którym roku Robert Goddard wystrzelił pierwszą rakietę na paliwo ciekłe?",
+      "poprawna": 1926,
+      "jednostka": "rok",
+      "ciekawostka": "Lot trwał zaledwie kilka sekund, ale zapoczątkował rozwój nowoczesnych rakiet."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Który wenecjanin opisał podróż do Chin w książce „Opisanie świata”?",
+      "odpowiedzi": [
+        "Krzysztof Kolumb",
+        "Marco Polo",
+        "Ibn Battuta",
+        "Vasco da Gama"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Po włosku ta książka jest znana jako „Il Milione”."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jak nazywa się system pisma dotykowego dla niewidomych, oparty na sześciu wypukłych punktach?",
+      "odpowiedzi": [
+        "Alfabet Morse'a",
+        "Pismo Braille'a",
+        "Stenografia",
+        "Kod Enigmy"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Louis Braille stworzył go jako nastolatek, sam będąc niewidomym od dzieciństwa."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Kto zaprojektował maszynę analityczną, uznawaną za pierwowzór komputera?",
+      "odpowiedzi": [
+        "Alan Turing",
+        "Blaise Pascal",
+        "Charles Babbage",
+        "Gottfried Leibniz"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Ada Lovelace napisała dla tej maszyny program, choć za życia Babbage'a nie zbudowano jej do końca."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Kto w 1938 roku wynalazł kserografię, czyli elektrostatyczne kopiowanie?",
+      "odpowiedzi": [
+        "Thomas Edison",
+        "Chester Carlson",
+        "Alexander Graham Bell",
+        "Guglielmo Marconi"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Pierwsza kopia powstała z napisu „10-22-38 Astoria”, czyli daty i miejsca eksperymentu."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jak nazywała się tratwa, na której Thor Heyerdahl przepłynął Pacyfik w 1947 roku?",
+      "odpowiedzi": [
+        "Gjøa",
+        "Kon-Tiki",
+        "Beagle",
+        "Santa Maria"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Podróż z Peru na wyspy Polinezji trwała około 101 dni."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Kto w 1885 roku opracował pierwszą skuteczną szczepionkę przeciw wściekliźnie?",
+      "odpowiedzi": [
+        "Robert Koch",
+        "Joseph Lister",
+        "Louis Pasteur",
+        "Edward Jenner"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Pierwsze szczepienie wykonano u chłopca, który został pogryziony przez wściekłego psa."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Który czeski pisarz w sztuce „R.U.R.” z 1920 roku spopularyzował słowo „robot”?",
+      "odpowiedzi": [
+        "Franz Kafka",
+        "Jaroslav Hašek",
+        "Karel Čapek",
+        "Milan Kundera"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Słowo pochodzi od czeskiego „robota”, czyli ciężkiej pracy."
+    },
+    {
+      "kategoria": "Wynalazcy i odkrywcy",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Kto w 1926 roku w Londynie zaprezentował działającą telewizję mechaniczną?",
+      "odpowiedzi": [
+        "Philo Farnsworth",
+        "John Logie Baird",
+        "Nikola Tesla",
+        "Guglielmo Marconi"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Jego system opierał się na obracającej się przed obiektywem tarczy z otworami."
+    }
+  ]
+}

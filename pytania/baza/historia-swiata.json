@@ -1,0 +1,361 @@
+{
+  "tytul": "Historia świata",
+  "pytania": [
+    {
+      "kategoria": "Historia świata",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "W którym roku wybuchła II wojna światowa?",
+      "odpowiedzi": [
+        "1914",
+        "1939",
+        "1945",
+        "1918"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Wojna trwała do 1945 roku i pochłonęła dziesiątki milionów istnień."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto był pierwszym prezydentem Stanów Zjednoczonych?",
+      "odpowiedzi": [
+        "Jefferson",
+        "Adams",
+        "Waszyngton",
+        "Lincoln"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Jego portret widnieje na banknocie jednodolarowym."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "W którym roku Konstantynopol został zdobyty przez Turków?",
+      "poprawna": 1453,
+      "jednostka": "rok",
+      "ciekawostka": "Zdobywca miasta, sułtan Mehmed II, otrzymał przydomek Zdobywca."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Rewolucja francuska rozpoczęła się w 1789 roku zdobyciem Bastylii.",
+      "poprawna": true,
+      "ciekawostka": "Dziś 14 lipca jest we Francji świętem narodowym."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Który władca zjednoczył mongolskie plemiona w 1206 roku?",
+      "odpowiedzi": [
+        "Kubilaj",
+        "Tamerlan",
+        "Czyngis-chan",
+        "Attyla"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "W 1206 roku został ogłoszony władcą wszystkich Mongołów."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "W którym roku Vasco da Gama dopłynął do Indii?",
+      "odpowiedzi": [
+        "1492",
+        "1510",
+        "1498",
+        "1488"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Podczas tej samej wyprawy Vasco da Gama opłynął Przylądek Dobrej Nadziei."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "liczba",
+      "trudnosc": 3,
+      "pytanie": "W którym roku podpisano pokój westfalski, kończący wojnę trzydziestoletnią?",
+      "poprawna": 1648,
+      "jednostka": "rok",
+      "ciekawostka": "Wojnę trzydziestoletnią zakończyły traktaty w Osnabrück i Münster."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "W którym mieście wybuchła rewolucja październikowa w 1917 roku?",
+      "odpowiedzi": [
+        "Kijów",
+        "Moskwa",
+        "Piotrogród",
+        "Kazań"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "W 1924 roku Piotrogród przemianowano na Leningrad."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Czyja wyprawa jako pierwsza opłynęła świat, ukończona w 1522 roku?",
+      "odpowiedzi": [
+        "Kolumba",
+        "Vasco da Gamy",
+        "Drake'a",
+        "Magellana"
+      ],
+      "poprawna": 3,
+      "ciekawostka": "Ferdynand Magellan zginął na Filipinach, a rejs dokończył Juan Sebastián Elcano."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "liczba",
+      "trudnosc": 3,
+      "pytanie": "W którym roku p.n.e. Qin Shi Huang zjednoczył Chiny?",
+      "poprawna": 221,
+      "jednostka": "rok p.n.e.",
+      "ciekawostka": "Jego grobowiec strzegła armia z ponad ośmiu tysięcy glinianych żołnierzy."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "prawda_falsz",
+      "trudnosc": 1,
+      "pytanie": "Jurij Gagarin był pierwszym człowiekiem w kosmosie.",
+      "poprawna": true,
+      "ciekawostka": "Lot trwał 108 minut i odbył się w 1961 roku."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jaka organizacja powstała w 1920 roku po I wojnie światowej i miała siedzibę w Genewie?",
+      "odpowiedzi": [
+        "ONZ",
+        "NATO",
+        "Unia Europejska",
+        "Liga Narodów"
+      ],
+      "poprawna": 3,
+      "ciekawostka": "Stany Zjednoczone nigdy nie przystąpiły do tej organizacji."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "W którym roku uchwalono amerykańską Deklarację Niepodległości?",
+      "odpowiedzi": [
+        "1789",
+        "1783",
+        "1776",
+        "1765"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Dokument podpisało 56 delegatów Kongresu Kontynentalnego."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Pokój wersalski z 1919 roku kończył którą wojnę?",
+      "odpowiedzi": [
+        "Drugą wojnę światową",
+        "Wojnę trzydziestoletnią",
+        "Pierwszą wojnę światową",
+        "Wojnę secesyjną"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Traktat podpisano w Sali Luster w pałacu w Wersalu."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto dowodził aliantami podczas lądowania w Normandii w 1944 roku?",
+      "odpowiedzi": [
+        "Montgomery",
+        "Patton",
+        "Eisenhower",
+        "MacArthur"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Desant D-Day odbył się 6 czerwca 1944 roku."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "W którym roku człowiek po raz pierwszy stanął na Księżycu?",
+      "odpowiedzi": [
+        "1961",
+        "1972",
+        "1969",
+        "1957"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Neil Armstrong powiedział: To mały krok dla człowieka, wielki skok dla ludzkości."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Która cywilizacja zbudowała Machu Picchu?",
+      "odpowiedzi": [
+        "Aztekowie",
+        "Majowie",
+        "Inkowie",
+        "Olmekowie"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Miasto leży wysoko w Andach, około 2400 metrów nad poziomem morza."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Kolumb był pierwszym Europejczykiem, który dotarł do Ameryki.",
+      "poprawna": false,
+      "ciekawostka": "Wikingowie dotarli na Nowy Ląd około 500 lat wcześniej, do L'Anse aux Meadows na Nowej Fundlandii."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Który wódz przeprowadził słonie przez Alpy w 218 roku p.n.e.?",
+      "odpowiedzi": [
+        "Pyrrus",
+        "Hannibal",
+        "Scypion",
+        "Cezar"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Część słoni zginęła podczas przeprawy przez góry."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "W którym roku p.n.e. zamordowano Juliusza Cezara?",
+      "poprawna": 44,
+      "jednostka": "rok p.n.e.",
+      "ciekawostka": "Według Swetoniusza został dźgnięty 23 razy."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Która wojna zakończyła się w 1975 roku upadkiem Sajgonu?",
+      "odpowiedzi": [
+        "Wojna w Zatoce",
+        "Wojna koreańska",
+        "Wojna w Afganistanie",
+        "Wojna wietnamska"
+      ],
+      "poprawna": 3,
+      "ciekawostka": "Miasto nazwano później Ho Chi Minh na cześć przywódcy Północy."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "prawda_falsz",
+      "trudnosc": 3,
+      "pytanie": "Napoleon Bonaparte był bardzo niskiego wzrostu.",
+      "poprawna": false,
+      "ciekawostka": "Mit wziął się m.in. stąd, że jego wzrost podawano w stopach francuskich, które były dłuższe od angielskich."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Które miasto zostało pogrzebane pod popiołem po wybuchu Wezuwiusza w 79 roku n.e.?",
+      "odpowiedzi": [
+        "Kartagina",
+        "Troja",
+        "Pompeje",
+        "Ninive"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Popiół i pumeks zachowały wiele śladów codziennego życia mieszkańców."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "W którym roku powstał Związek Radziecki?",
+      "odpowiedzi": [
+        "1922",
+        "1917",
+        "1924",
+        "1930"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Pierwszym przewodniczącym rządu radzieckiego był Włodzimierz Lenin."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto przewodził ruchowi niepodległościowemu Indii opartemu na biernym oporze?",
+      "odpowiedzi": [
+        "Nehru",
+        "Jinnah",
+        "Gandhi",
+        "Tagore"
+      ],
+      "poprawna": 2,
+      "ciekawostka": "Mahatma znaczy po sanskrycie „wielka dusza”."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jaka epidemia w XIV wieku zabiła dużą część ludności Europy?",
+      "odpowiedzi": [
+        "Czarna śmierć",
+        "Ospa",
+        "Cholera",
+        "Tyfus"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Szacuje się, że zginęła wtedy od jednej trzeciej do połowy mieszkańców Europy."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Które miasto było stolicą Imperium Inków?",
+      "odpowiedzi": [
+        "Tenochtitlan",
+        "Tiwanaku",
+        "Chan Chan",
+        "Cuzco"
+      ],
+      "poprawna": 3,
+      "ciekawostka": "Nazwa Cuzco oznacza w języku keczua „pępek świata”."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Rolnictwo pojawiło się wcześniej niż pismo.",
+      "poprawna": true,
+      "ciekawostka": "Pierwsze pismo, klinowe, powstało w Mezopotamii około 3200 roku p.n.e."
+    },
+    {
+      "kategoria": "Historia świata",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Kto podbił państwo Azteków w 1521 roku?",
+      "odpowiedzi": [
+        "Francisco Pizarro",
+        "Hernán Cortés",
+        "Diego de Almagro",
+        "Juan Ponce de León"
+      ],
+      "poprawna": 1,
+      "ciekawostka": "Pizarro podbił państwo Inków kilkanaście lat później."
+    }
+  ]
+}

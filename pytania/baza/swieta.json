@@ -1,0 +1,538 @@
+{
+  "tytul": "Święta",
+  "pytania": [
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Co łamie się przy wigilijnym stole przed kolacją?",
+      "odpowiedzi": [
+        "Opłatek",
+        "Makowiec",
+        "Kutia",
+        "Barszcz"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Opłatek to cienki wafel z wytłoczoną szopką. Każdy domownik dostaje kawałek i składa życzenia."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jaka ryba najbardziej kojarzy się z polską Wigilią?",
+      "odpowiedzi": [
+        "Karp",
+        "Łosoś",
+        "Tuńczyk",
+        "Pstrąg"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Przed świętami karpie często pływały w wannach, zanim trafiły na stół."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Z czego zrobiony jest barszcz czerwony?",
+      "odpowiedzi": [
+        "Buraki",
+        "Groch",
+        "Ziemniaki",
+        "Pietruszka"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Barszcz czerwony to klarowny wywar z buraków, często podawany z uszkami."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "prawda_falsz",
+      "trudnosc": 1,
+      "pytanie": "Pod obrusem na wigilijnym stole kładzie się sianko.",
+      "poprawna": true,
+      "ciekawostka": "Sianko przypomina o stajence, w której według Ewangelii urodził się Jezus."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Jak nazywa się nocna msza odprawiana w Boże Narodzenie?",
+      "odpowiedzi": [
+        "Pasterka",
+        "Roraty",
+        "Gorzkie żale",
+        "Droga krzyżowa"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Nazwa nawiązuje do pasterzy, którzy według Ewangelii jako pierwsi przyszli do stajenki."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "prawda_falsz",
+      "trudnosc": 1,
+      "pytanie": "W Polsce przy wigilijnym stole często zostawia się wolne nakrycie dla niespodziewanego gościa.",
+      "poprawna": true,
+      "ciekawostka": "Wolne miejsce symbolizuje gościnność, a czasem pamięć o bliskich, których zabrakło."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Którą kolędę zaczyna wers „Bóg się rodzi, moc truchleje”?",
+      "odpowiedzi": [
+        "Bóg się rodzi",
+        "Wśród nocnej ciszy",
+        "Lulajże, Jezuniu",
+        "Dzisiaj w Betlejem"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "To jedna z najbardziej znanych polskich kolęd, śpiewana w kościołach od pokoleń."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "liczba",
+      "trudnosc": 3,
+      "pytanie": "W którym roku po raz pierwszy wykonano kolędę „Cicha noc”?",
+      "poprawna": 1818,
+      "jednostka": "rok",
+      "ciekawostka": "Wykonano ją w kościele w austriackim Oberndorfie. Tekst napisał ksiądz Joseph Mohr."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "W jakim języku napisano oryginalną wersję kolędy „Cicha noc”?",
+      "odpowiedzi": [
+        "Niemiecki",
+        "Angielski",
+        "Włoski",
+        "Polski"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Tytuł po niemiecku brzmi „Stille Nacht”. Kolęda obiegła świat dzięki tłumaczeniom."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Od którego świętego biskupa wywodzi się postać Świętego Mikołaja?",
+      "odpowiedzi": [
+        "Mikołaja z Miry",
+        "Benedykta z Nursji",
+        "Franciszka z Asyżu",
+        "Wojciecha z Pragi"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Według tradycji Mikołaj potajemnie obdarowywał potrzebujących, a patronuje m.in. dzieciom i marynarzom."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kiedy w Polsce obchodzi się Mikołajki?",
+      "odpowiedzi": [
+        "6 grudnia",
+        "24 grudnia",
+        "1 grudnia",
+        "31 grudnia"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "W tym dniu dzieci często znajdują rano małe upominki od Świętego Mikołaja."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jak ma na imię czerwononosy renifer z piosenki o Świętym Mikołaju?",
+      "odpowiedzi": [
+        "Rudolf",
+        "Dasher",
+        "Comet",
+        "Cupid"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Postać stworzył w 1939 roku Robert L. May na zlecenie sieci domów towarowych."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Co według tradycji ciągnie sanie Świętego Mikołaja?",
+      "odpowiedzi": [
+        "Renifery",
+        "Konie",
+        "Psy",
+        "Kozy"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Renifery należą do nielicznych jeleniowatych, u których poroże noszą także samice."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Wigilia Bożego Narodzenia jest w Kościele katolickim dniem postnym.",
+      "poprawna": true,
+      "ciekawostka": "Tradycyjnie w tym dniu nie je się mięsa, a wieczerzę zaczyna się po pojawieniu się pierwszej gwiazdki."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Z czego przygotowuje się opłatek?",
+      "odpowiedzi": [
+        "Z mąki pszennej i wody",
+        "Z ryżu i miodu",
+        "Z mleka i jajek",
+        "Z kakao i cukru"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Opłatek poświęca się w kościele, a dzieli w domu przed kolacją."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Od jakiego łacińskiego słowa pochodzi nazwa Wigilia?",
+      "odpowiedzi": [
+        "Vigilia (czuwanie)",
+        "Natalis (narodziny)",
+        "Sanctus (święty)",
+        "Pax (pokój)"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Po łacinie „vigilia” znaczy czuwanie. W kalendarzu kościelnym to dzień przed świętem."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Które ciasto z makiem jest tradycyjnym wypiekiem świątecznym?",
+      "odpowiedzi": [
+        "Makowiec",
+        "Szarlotka",
+        "Sernik",
+        "Jabłecznik"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Makowiec to zwijane ciasto drożdżowe z masą makową, często z miodem i bakaliami."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Z którego polskiego miasta pochodzi słynny piernik?",
+      "odpowiedzi": [
+        "Toruń",
+        "Gdańsk",
+        "Kraków",
+        "Wrocław"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Toruń to także rodzinne miasto Mikołaja Kopernika."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "liczba",
+      "trudnosc": 1,
+      "pytanie": "Ile świec ma tradycyjny wieniec adwentowy?",
+      "poprawna": 4,
+      "jednostka": "świece",
+      "ciekawostka": "Trzy świece są fioletowe, a jedna różowa, zapalana w trzecią niedzielę Adwentu."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "liczba",
+      "trudnosc": 1,
+      "pytanie": "Ilu było apostołów Jezusa?",
+      "poprawna": 12,
+      "jednostka": "apostołów",
+      "ciekawostka": "Po zdradzie Judasza jego miejsce zajął Maciej, co opisują Dzieje Apostolskie."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jak nazywa się gwiazda, która według Ewangelii prowadziła mędrców do Betlejem?",
+      "odpowiedzi": [
+        "Gwiazda Betlejemska",
+        "Gwiazda Polarna",
+        "Gwiazda Wieczorna",
+        "Gwiazda Poranna"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Ewangelia Mateusza opisuje tę gwiazdę, ale nie podaje, czym konkretnie była."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Co znaczy angielska nazwa „Christmas”?",
+      "odpowiedzi": [
+        "Msza Chrystusa",
+        "Noc Świętego",
+        "Dzień światła",
+        "Zimowe przesilenie"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Nazwa pochodzi od staroangielskiego „Cristes mæsse”, czyli msza Chrystusa."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "liczba",
+      "trudnosc": 3,
+      "pytanie": "W którym roku św. Franciszek z Asyżu zorganizował w Greccio pierwszą żywą szopkę?",
+      "poprawna": 1223,
+      "jednostka": "rok",
+      "ciekawostka": "Od tego czasu szopki stały się częścią świątecznych zwyczajów w wielu krajach."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Kto skomponował ukraińską kolędę „Szczedryk”, znaną na świecie jako „Carol of the Bells”?",
+      "odpowiedzi": [
+        "Mykoła Leontowycz",
+        "Piotr Czajkowski",
+        "Igor Strawiński",
+        "Antonín Dvořák"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Melodia naśladuje dzwonienie, a utwór powstał w 1916 roku."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto napisał „Opowieść wigilijną”?",
+      "odpowiedzi": [
+        "Charles Dickens",
+        "Lew Tołstoj",
+        "Victor Hugo",
+        "Mark Twain"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Skąpy bogacz Scrooge przechodzi w wigilijną noc przemianę po wizytach duchów."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Który kompozytor napisał balet „Dziadek do orzechów”?",
+      "odpowiedzi": [
+        "Piotr Czajkowski",
+        "Igor Strawiński",
+        "Fryderyk Chopin",
+        "Siergiej Prokofiew"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Premiera baletu odbyła się w Petersburgu w 1892 roku."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Jakie fast-foodowe danie tradycyjnie je się w Japonii na Boże Narodzenie?",
+      "odpowiedzi": [
+        "Kurczak z KFC",
+        "Pizza",
+        "Hamburger",
+        "Tacos"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Ta tradycja narodziła się w latach 70. XX wieku dzięki reklamie sieci."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "W Japonii 25 grudnia jest dniem wolnym od pracy, bo to święto państwowe.",
+      "poprawna": false,
+      "ciekawostka": "Boże Narodzenie nie jest tam świętem państwowym, a mimo to bywa bardzo popularne."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "liczba",
+      "trudnosc": 3,
+      "pytanie": "Ile porannych mszy, zwanych Simbang Gabi, odprawia się na Filipinach przed Bożym Narodzeniem?",
+      "poprawna": 9,
+      "jednostka": "mszy",
+      "ciekawostka": "Msze rozpoczynają się 16 grudnia, a wierni przychodzą na nie o świcie."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "liczba",
+      "trudnosc": 3,
+      "pytanie": "Ile dni trwają w Meksyku tradycyjne posady, czyli wieczorne procesje przed Bożym Narodzeniem?",
+      "poprawna": 9,
+      "jednostka": "dni",
+      "ciekawostka": "Posady odbywają się od 16 do 24 grudnia, a każdego wieczoru spotykają się sąsiedzi."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Ilu świątecznych psotników-trolli, zwanych Jólasveinar, przychodzi na Islandię przed Bożym Narodzeniem?",
+      "odpowiedzi": [
+        "13",
+        "9",
+        "12",
+        "7"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Każdej nocy jeden z nich zostawia w bucie dziecka drobny prezent albo psikusa, jeśli dziecko było niegrzeczne."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Kto we włoskiej tradycji przynosi dzieciom prezenty 6 stycznia?",
+      "odpowiedzi": [
+        "Befana",
+        "Fata Morgana",
+        "Santa Lucia",
+        "Strega Nona"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Nazwa Befana pochodzi od słowa „Epifania”, czyli Objawienie Pańskie."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "W którym dniu stycznia Rosyjski Kościół Prawosławny obchodzi Boże Narodzenie?",
+      "odpowiedzi": [
+        "7",
+        "6",
+        "1",
+        "14"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Różnica wynika z kalendarzy. Między kalendarzem juliańskim a gregoriańskim jest 13 dni różnicy."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "W którym dniu grudnia w Szwecji obchodzi się dzień świętej Łucji?",
+      "odpowiedzi": [
+        "13",
+        "6",
+        "24",
+        "4"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "W tym dniu w wielu szwedzkich domach i szkołach występuje dziewczyna w białej todze i koronie ze świec."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "Ile dni trwa żydowskie święto Chanuka?",
+      "odpowiedzi": [
+        "8",
+        "7",
+        "6",
+        "10"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Święto upamiętnia ponowne poświęcenie Świątyni Jerozolimskiej, a zapala się kolejne świece na chanukiji."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Wszystkie kościoły chrześcijańskie obchodzą Boże Narodzenie 25 grudnia.",
+      "poprawna": false,
+      "ciekawostka": "Kościoły prawosławne, m.in. w Rosji, obchodzą je 7 stycznia, a Kościół ormiański 6 stycznia."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "liczba",
+      "trudnosc": 2,
+      "pytanie": "W którym roku miał premierę film „Kevin sam w domu”?",
+      "poprawna": 1990,
+      "jednostka": "rok",
+      "ciekawostka": "Macaulay Culkin, który zagrał Kevina, miał wtedy około dziesięciu lat."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Który aktor zagrał główną rolę w „Kevinie samym w domu”?",
+      "odpowiedzi": [
+        "Macaulay Culkin",
+        "Michael J. Fox",
+        "Ben Stiller",
+        "Jim Carrey"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Film z 1990 roku doczekał się kontynuacji „Kevin sam w Nowym Jorku” z 1992 roku."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Akcja filmu „Szklana pułapka” dzieje się w Wigilię Bożego Narodzenia.",
+      "poprawna": true,
+      "ciekawostka": "Bruce Willis walczy z terrorystami w wieżowcu w Los Angeles."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 2,
+      "pytanie": "W którym roku wydano piosenkę „Last Christmas” zespołu Wham!?",
+      "odpowiedzi": [
+        "1984",
+        "1982",
+        "1986",
+        "1988"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Autorem piosenki jest George Michael, lider zespołu."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 1,
+      "pytanie": "Kto wykonał przebój „All I Want for Christmas Is You”?",
+      "odpowiedzi": [
+        "Mariah Carey",
+        "Adele",
+        "Shakira",
+        "Rihanna"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Piosenka z 1994 roku jest jednym z najbardziej znanych świątecznych hitów."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "wybor",
+      "trudnosc": 3,
+      "pytanie": "Jak nazywa się miasteczko, w którym rozgrywa się akcja filmu „Gremliny”?",
+      "odpowiedzi": [
+        "Kingston Falls",
+        "Springfield",
+        "Shelbyville",
+        "Stars Hollow"
+      ],
+      "poprawna": 0,
+      "ciekawostka": "Film z 1984 roku łączy świąteczny klimat z elementami horroru i komedii."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "prawda_falsz",
+      "trudnosc": 2,
+      "pytanie": "Kolęda „Lulajże, Jezuniu” ma charakter kołysanki.",
+      "poprawna": true,
+      "ciekawostka": "Słowa opowiadają o śpiącym Dzieciątku, a melodia kojarzy się z kołysaniem."
+    },
+    {
+      "kategoria": "Święta",
+      "typ": "prawda_falsz",
+      "trudnosc": 3,
+      "pytanie": "W Holandii Święty Mikołaj nazywa się Sinterklaas.",
+      "poprawna": true,
+      "ciekawostka": "Holenderski Sinterklaas obchodzi swoje święto 5 grudnia, a prezenty zostawia się w butach."
+    }
+  ]
+}
